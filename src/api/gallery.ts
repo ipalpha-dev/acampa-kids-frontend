@@ -43,6 +43,7 @@ export interface GalleryPhoto {
   eventId: string | null;
   placement: "event" | "unsorted" | "album";
   takenAt: string | null;
+  caption: string | null;
   createdAt: string | null;
   contentType: string;
   bytes: number;

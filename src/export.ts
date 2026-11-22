@@ -1,7 +1,7 @@
 import * as XLSX from "xlsx";
 import { GROUP_META, bedroomLabel, type Bedroom } from "./api/bedrooms";
 import { fetchCamper, medicationsText, type Camper, type CamperCheckin, type HealthInfo, type Responsible } from "./api/campers";
-import { emailOf, fetchPersonData, phoneOf, type EmergencyContact, type HealthList } from "./api/people";
+import { emailOf, emergencyLines, fetchPersonData, phoneOf, type HealthList } from "./api/people";
 import { fetchStaff, ROOM_ROLE_META, type Staff } from "./api/staff";
 import { speakDateTime } from "./dates";
 import { loadHealthLists } from "./hooks/usePersonData";
@@ -118,12 +118,6 @@ function checkinBy(c: CamperCheckin | null | undefined, selfId?: string): string
   return c.note ? `${base} (${c.note})` : base;
 }
 
-function emergencyText(e: EmergencyContact | null | undefined): string {
-  if (!e) return "";
-  if (typeof e === "string") return e;
-  return [e.name, e.relation ? `(${e.relation})` : "", phone(e.phone)].filter(Boolean).join(" ");
-}
-
 function healthColumns(h: HealthInfo | null | undefined, hl: (id: string) => string, withNeuro: boolean): Row {
   const row: Row = {
     [tx("Peso (kg)")]: h?.weightKg ?? "",
@@ -160,7 +154,8 @@ async function readCamper(ctx: ExportContext, id: string): Promise<CamperLive> {
       fetchPersonData(ctx.token, id, "emergencyContact").catch(() => null),
     ]);
     responsiblePhones = phones.filter((p): p is string => !!p).map(phone);
-    emergency = emergencyText(contact);
+    const lines = emergencyLines(contact, phone);
+    emergency = lines.join(" · ");
   }
   return { health: ctx.healthAllowed ? (page.health ?? null) : null, responsibles, responsiblePhones, emergency };
 }

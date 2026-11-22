@@ -2,6 +2,19 @@ import type { Locale } from "../locales";
 
 /** The family confirms what is shared about THEMSELVES with the camp (decision 87, parent area). */
 export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, string>>> = {
+  // ── the church asks the family which birth date of a child is right ──
+  "Qual é a data de nascimento de {name}?": {
+    en: "What is {name}'s date of birth?",
+    es: "¿Cuál es la fecha de nacimiento de {name}?",
+    fr: "Quelle est la date de naissance de {name} ?",
+    de: "Wann ist {name} geboren?",
+  },
+  "Outra data": {
+    en: "Another date",
+    es: "Otra fecha",
+    fr: "Une autre date",
+    de: "Anderes Datum",
+  },
   "Confirme o que você compartilha com o acampamento": {
     en: "Confirm what you share with the camp",
     es: "Confirma lo que compartes con el campamento",

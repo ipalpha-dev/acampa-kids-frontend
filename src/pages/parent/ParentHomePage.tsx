@@ -8,6 +8,7 @@ import KidIcon from "../../components/KidIcon";
 import LinkRequestsCard from "../../components/LinkRequestsCard";
 import ParentKidTabs from "../../components/ParentKidTabs";
 import PendingKindsCard from "../../components/PendingKindsCard";
+import BirthDateReviewCard from "../../components/BirthDateReviewCard";
 import CampAuthorizationCard from "../../components/CampAuthorizationCard";
 import PersonContact from "../../components/PersonContact";
 import PlayScene from "../../components/PlayScene";
@@ -250,6 +251,7 @@ export default function ParentHomePage({ user, token, access }: ParentHomePagePr
   }
 
   const kids: Camper[] = data.kids.map((k) => k.camper);
+  const kidNames = kids.map((kid) => ({ personId: kid.personId, name: kid.name }));
   const selectedKid = data.kids.find((kid) => kid.camper.id === selectedKidId) ?? data.kids[0];
   const sex = kidIconSex(selectedKid.bedroom?.group, selectedKid.camper.sex);
 
@@ -268,6 +270,9 @@ export default function ParentHomePage({ user, token, access }: ParentHomePagePr
 
       {/* what the camp asks about THEM, not shared until they confirm (decision 87) */}
       <PendingKindsCard token={token} />
+
+      {/* a child's birth date the church asks the family to confirm */}
+      <BirthDateReviewCard token={token} kids={kidNames} />
 
       {/* the camp authorization each child still needs, with the exact text (decision 13) — never withdrawn here */}
       <CampAuthorizationCard token={token} kids={kids.map((k) => ({ id: k.id, name: k.name }))} />

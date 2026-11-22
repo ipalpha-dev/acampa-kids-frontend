@@ -7,6 +7,7 @@ import { formatBrazilPhoneClient } from "../../phoneFormat";
 import { roleMeta, sortRoles, type CoreRole, type LoggedUser } from "../../roles";
 import { useParentHome, type MyKid } from "../../store/derive";
 import { useCamperLive, usePersonData } from "../../hooks/usePersonData";
+import { emergencyLines } from "../../api/people";
 import styles from "../../styles/ops.module.scss";
 
 interface ParentProfileProps {
@@ -35,7 +36,7 @@ function KidPersonData({ token, kidId }: { token: string; kidId: string }) {
   const emergency = usePersonData(token, kidId, "emergencyContact");
   const doc = usePersonData(token, kidId, "document");
   const loading = emergency.loading || doc.loading;
-  const ec = emergency.data;
+  const emergencyShown = emergencyLines(emergency.data, formatBrazilPhoneClient);
   const d = doc.data;
   const rg = d && typeof d === "object" && typeof d.rg === "string" ? d.rg : "";
   const cpf = d && typeof d === "object" && typeof d.cpf === "string" ? d.cpf : typeof d === "string" ? d : "";
@@ -48,8 +49,8 @@ function KidPersonData({ token, kidId }: { token: string; kidId: string }) {
         <dd>
           {emergency.error ? (
             <em className="staff-card__missing">{tx("no IPAlpha, em Meus dados")}</em>
-          ) : ec ? (
-            [ec.name, ec.relation && `(${ec.relation})`, ec.phone && formatBrazilPhoneClient(ec.phone)].filter(Boolean).join(" ")
+          ) : emergencyShown.length > 0 ? (
+            emergencyShown.join(" · ")
           ) : (
             "—"
           )}

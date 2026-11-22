@@ -712,6 +712,7 @@ function Viewer({ token, state, onClose, onMove }: { token: string; state: { lis
           <div className={css.viewerFrame} key={photo.id}>
             <PhotoImage token={token} path={photo.mediumUrl} alt={tx("Foto {n} de {total}", { n: (state?.index ?? 0) + 1, total: count })} />
           </div>
+          {photo.caption && <p className={css.viewerCaption}>{photo.caption}</p>}
           {error && (
             <p className="cat-hint cat-hint--error" role="alert">
               {error}

@@ -445,6 +445,14 @@ $ease: cubic-bezier(.22, .61, .36, 1);
   }
 }
 
+.viewerCaption {
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  animation: fade .24s ease both;
+}
+
 .viewerBar {
   display: flex;
   flex-wrap: wrap;
@@ -463,6 +471,7 @@ $ease: cubic-bezier(.22, .61, .36, 1);
   .empty,
   .bulk,
   .viewerFrame,
+  .viewerCaption,
   .photoLoading,
   .skeleton {
     animation: none;

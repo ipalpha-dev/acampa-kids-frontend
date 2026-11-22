@@ -69,10 +69,35 @@ export async function fetchHealthLists(token: string): Promise<HealthList[]> {
 /** Data kinds a role may read per person (persons-api role rules decide; each read is logged for the person). */
 export type PersonDataKind = "phone" | "email" | "document" | "address" | "medical" | "school" | "emergencyContact" | "churchRelationship";
 
+/** A contact typed by hand: a phone, with a name when one was given. */
 export interface EmergencyContact {
-  name: string;
+  name?: string;
   phone: string;
   relation?: string;
+}
+
+/** A person of the church named as who to call; the phone is theirs, read now. */
+export interface EmergencyPerson {
+  id: string;
+  personId: string;
+  fullName: string;
+  nickname?: string;
+  phone?: string;
+  label?: string;
+}
+
+/** Who to call for a person: the church people named and the contacts typed by hand, in the order to call. */
+export interface EmergencyData {
+  contacts: EmergencyContact[];
+  people: EmergencyPerson[];
+}
+
+/** One line per person to call, named people first. */
+export function emergencyLines(data: EmergencyData | null | undefined, formatPhone: (phone: string) => string): string[] {
+  if (!data) return [];
+  const lines = data.people.map((person) => [person.fullName, person.label ? `(${person.label})` : "", person.phone ? formatPhone(person.phone) : ""].filter(Boolean).join(" "));
+  const typedLines = data.contacts.map((typed) => [typed.name, typed.relation ? `(${typed.relation})` : "", formatPhone(typed.phone)].filter(Boolean).join(" "));
+  return [...lines, ...typedLines];
 }
 
 /** persons-api answers contacts as lists (`[{e164}]`, `[{address}]`); older shapes are tolerated. */
@@ -85,7 +110,7 @@ export interface PersonDataMap {
   address: Record<string, unknown> | null;
   medical: HealthInfo | null;
   school: { name: string; grade: string } | null;
-  emergencyContact: EmergencyContact | null;
+  emergencyContact: EmergencyData | null;
   churchRelationship: Record<string, unknown> | null;
 }
 
