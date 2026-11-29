@@ -296,7 +296,7 @@ $ease: cubic-bezier(.22, .61, .36, 1);
   border-radius: 14px;
   background: var(--sky);
   box-shadow: 0 4px 0 rgba(24, 61, 54, .12);
-  cursor: zoom-in;
+  cursor: pointer;
   transition: transform .22s $ease, border-color .18s ease, box-shadow .18s ease;
 
   &:hover { transform: translateY(-2px); }
