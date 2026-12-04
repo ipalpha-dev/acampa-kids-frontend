@@ -7,7 +7,7 @@ import HealthAlerts from "../../components/HealthAlerts";
 import KidIcon from "../../components/KidIcon";
 import LinkRequestsCard from "../../components/LinkRequestsCard";
 import ParentKidTabs from "../../components/ParentKidTabs";
-import PendingKindsCard from "../../components/PendingKindsCard";
+import ShareCard from "../../components/ShareCard";
 import BirthDateReviewCard from "../../components/BirthDateReviewCard";
 import CampAuthorizationCard from "../../components/CampAuthorizationCard";
 import PersonContact from "../../components/PersonContact";
@@ -240,7 +240,7 @@ export default function ParentHomePage({ user, token, access }: ParentHomePagePr
     return (
       <div className="admin-page">
         <h1 className="admin-title">{hello}</h1>
-        <PendingKindsCard token={token} />
+        <ShareCard token={token} />
         <p className="opt-empty">
           {tx("Ainda não encontramos nenhuma criança ligada a você neste acampamento.")}
           <br />
@@ -268,8 +268,8 @@ export default function ParentHomePage({ user, token, access }: ParentHomePagePr
 
       <CheckinQrDialog kids={kids} active={access.checkin} />
 
-      {/* what the camp asks about THEM, not shared until they confirm (decision 87) */}
-      <PendingKindsCard token={token} />
+      {/* what the camp asks about THEM, not shared until they confirm */}
+      <ShareCard token={token} />
 
       {/* a child's birth date the church asks the family to confirm */}
       <BirthDateReviewCard token={token} kids={kidNames} />

@@ -1,16 +1,12 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { I18nProvider } from "../i18n";
-import PendingKindsCard from "./PendingKindsCard";
+import ShareCard from "./ShareCard";
 
-/** Decision 87: a responsável added by an accepted link request confirms what is shared about THEMSELVES. */
+/** A responsável (implied through their kid) confirms what is shared about THEMSELVES. */
 const TITLE = "Confirme o que você compartilha com o acampamento";
 
-const view = (kinds: string[]) => ({
-  editionId: "ed-1",
-  items: kinds.length ? [{ membershipId: "m1", kind: "involved", personId: "kid-1", role: "participante", editionId: "ed-1", granted: [], requested: kinds }] : [],
-  kinds,
-});
+const view = (kinds: string[]) => ({ kinds, reasons: {} });
 
 type Call = { method: string; path: string; body: unknown };
 
@@ -31,9 +27,9 @@ function stubApi(answers: Record<string, () => Response>) {
 
 let n = 0;
 /** a fresh session token per test: "agora não" is remembered per session for the visit */
-const ui = () => render(<I18nProvider><PendingKindsCard token={`tok-${++n}`} /></I18nProvider>);
+const ui = () => render(<I18nProvider><ShareCard token={`tok-${++n}`} /></I18nProvider>);
 
-describe("pending kinds step (decision 87)", () => {
+describe("share step", () => {
   beforeEach(() => {
     vi.spyOn(navigator, "languages", "get").mockReturnValue(["pt-BR"]);
     vi.stubGlobal("matchMedia", (q: string) => ({ matches: false, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} }));
@@ -44,7 +40,7 @@ describe("pending kinds step (decision 87)", () => {
   });
 
   it("shows the step in friendly words when something is pending", async () => {
-    stubApi({ "GET /api/pending-kinds": () => Response.json(view(["email", "emergencyContact", "phone"])) });
+    stubApi({ "GET /api/share": () => Response.json(view(["email", "emergencyContact", "phone"])) });
     ui();
     expect(await screen.findByText(TITLE)).toBeInTheDocument();
     expect(screen.getByText("Seu celular")).toBeInTheDocument();
@@ -53,8 +49,8 @@ describe("pending kinds step (decision 87)", () => {
     expect(screen.getByText(/Nada é compartilhado antes de você confirmar/)).toBeInTheDocument();
   });
 
-  it("nothing pending → no step", async () => {
-    const calls = stubApi({ "GET /api/pending-kinds": () => Response.json(view([])) });
+  it("nothing asked → no step", async () => {
+    const calls = stubApi({ "GET /api/share": () => Response.json(view([])) });
     ui();
     await waitFor(() => expect(calls.length).toBe(1));
     expect(screen.queryByText(TITLE)).toBeNull();
@@ -62,25 +58,25 @@ describe("pending kinds step (decision 87)", () => {
 
   it("confirm sends exactly the shown kinds and thanks the family", async () => {
     const calls = stubApi({
-      "GET /api/pending-kinds": () => Response.json(view(["email", "phone"])),
-      "POST /api/pending-kinds/confirm": () => Response.json({ ...view(["email", "phone"]), confirmed: 1 }),
+      "GET /api/share": () => Response.json(view(["email", "phone"])),
+      "POST /api/share/confirm": () => Response.json(view([])),
     });
     ui();
     fireEvent.click(await screen.findByRole("button", { name: "Confirmar e compartilhar" }));
     expect(await screen.findByText(/Obrigado! Agora a equipe pode cuidar bem da sua criança/)).toBeInTheDocument();
-    expect(calls.find((c) => c.method === "POST")).toEqual({ method: "POST", path: "/api/pending-kinds/confirm", body: { kinds: ["email", "phone"] } });
+    expect(calls.find((c) => c.method === "POST")).toEqual({ method: "POST", path: "/api/share/confirm", body: { kinds: ["email", "phone"] } });
     expect(screen.getByRole("button", { name: "Confirmar e compartilhar", hidden: true })).toBeDisabled();
   });
 
-  it("409 PENDING_CHANGED: the new list is shown with a gentle note, and the next confirm sends the new kinds", async () => {
+  it("409 SHARE_CHANGED: the new list is shown with a gentle note, and the next confirm sends the new kinds", async () => {
     let round = 0;
     const calls = stubApi({
-      "GET /api/pending-kinds": () => Response.json(view(round === 0 ? ["phone"] : ["address", "phone"])),
-      "POST /api/pending-kinds/confirm": () => {
+      "GET /api/share": () => Response.json(view(round === 0 ? ["phone"] : ["address", "phone"])),
+      "POST /api/share/confirm": () => {
         round++;
         return round === 1
-          ? Response.json({ error: { code: "PENDING_CHANGED", reason: "pendingChanged", kinds: ["address", "phone"], message: "x" } }, { status: 409 })
-          : Response.json({ ...view(["address", "phone"]), confirmed: 1 });
+          ? Response.json({ error: { code: "SHARE_CHANGED", kinds: ["address", "phone"], message: "x" } }, { status: 409 })
+          : Response.json(view([]));
       },
     });
     ui();
@@ -94,7 +90,7 @@ describe("pending kinds step (decision 87)", () => {
   });
 
   it("'Agora não' just hides the step for this visit; nothing is sent", async () => {
-    const calls = stubApi({ "GET /api/pending-kinds": () => Response.json(view(["phone"])) });
+    const calls = stubApi({ "GET /api/share": () => Response.json(view(["phone"])) });
     ui();
     fireEvent.click(await screen.findByRole("button", { name: "Agora não" }));
     // it shrinks away (still mounted for the animation), out of reach
@@ -105,8 +101,8 @@ describe("pending kinds step (decision 87)", () => {
 
   it("a failed confirm says so gently and keeps the step", async () => {
     stubApi({
-      "GET /api/pending-kinds": () => Response.json(view(["phone"])),
-      "POST /api/pending-kinds/confirm": () => Response.json({ error: { code: "INTERNAL", message: "x" } }, { status: 500 }),
+      "GET /api/share": () => Response.json(view(["phone"])),
+      "POST /api/share/confirm": () => Response.json({ error: { code: "INTERNAL", message: "x" } }, { status: 500 }),
     });
     ui();
     fireEvent.click(await screen.findByRole("button", { name: "Confirmar e compartilhar" }));

@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState } from "react";
 import { ApiError } from "../api/client";
-import { confirmPendingKinds, fetchPendingKinds, type SharedKind } from "../api/pendingKinds";
+import { confirmShare, fetchShareAsk, type SharedKind } from "../api/share";
 import { useI18n } from "../i18n";
-import styles from "./PendingKindsCard.module.scss";
+import styles from "./ShareCard.module.scss";
 
-interface PendingKindsCardProps {
+interface ShareCardProps {
   /** the family's session (its own responsável role token answers in IPAlpha) */
   token: string;
 }
@@ -27,11 +27,11 @@ let laterFor: string | null = null;
 type Note = { kind: "done" | "changed" | "error"; text: string };
 
 /**
- * Decision 87: someone who just became responsável for a kid (an accepted link request) shares nothing about
+ * Someone responsável for a kid (Kevyn, 2026-12-04: `responsavel` held through the link) shares nothing about
  * THEMSELVES until they confirm. One gentle step lists it in friendly words; one button confirms exactly what
  * is shown (all-or-nothing). If what is asked changed meanwhile (409), the new list is shown with a note.
  */
-export default function PendingKindsCard({ token }: PendingKindsCardProps) {
+export default function ShareCard({ token }: ShareCardProps) {
   const { tx } = useI18n();
   const [kinds, setKinds] = useState<SharedKind[]>([]);
   const [busy, setBusy] = useState(false);
@@ -40,9 +40,9 @@ export default function PendingKindsCard({ token }: PendingKindsCardProps) {
 
   const load = useCallback(async () => {
     try {
-      const pending = await fetchPendingKinds(token);
-      setKinds(pending.items.length > 0 ? pending.kinds : []);
-      return pending.items.length > 0 ? pending.kinds : [];
+      const ask = await fetchShareAsk(token);
+      setKinds(ask.kinds);
+      return ask.kinds;
     } catch {
       // nothing to ask right now — the step simply stays away
       return null;
@@ -64,10 +64,10 @@ export default function PendingKindsCard({ token }: PendingKindsCardProps) {
     setBusy(true);
     setNote(null);
     try {
-      await confirmPendingKinds(token, kinds);
+      await confirmShare(token, kinds);
       setNote({ kind: "done", text: tx("Obrigado! Agora a equipe pode cuidar bem da sua criança e falar com você quando precisar.") });
     } catch (err) {
-      if (err instanceof ApiError && err.code === "PENDING_CHANGED") {
+      if (err instanceof ApiError && err.code === "SHARE_CHANGED") {
         const fresh = await load();
         if (fresh && fresh.length > 0) setNote({ kind: "changed", text: tx("O que pedimos mudou um pouquinho. Confira a lista de novo, por favor.") });
       } else {
