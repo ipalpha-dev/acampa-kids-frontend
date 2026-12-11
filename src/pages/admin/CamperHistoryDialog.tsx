@@ -46,7 +46,7 @@ export default function CamperHistoryDialog({ token, open, camperId, camperName,
     <Dialog open={open} onClose={onClose} title={tx("Histórico de alterações")} width={640}>
       <div className="cat-form">
         <h2 className="cat-form__title">{tx("🕓 Alterações · {name}", { name: first })}</h2>
-        <p className="cat-hint">{tx("Mostra quais campos mudaram, quem mudou e quando. Os dados ficam guardados no IPAlpha.")}</p>
+        <p className="cat-hint">{tx("Mostra quais campos mudaram, quem mudou e quando. Os dados ficam guardados no Ipalpha.")}</p>
         {error && <p className="message message--error">{error}</p>}
         {!error && changes === null && <p className="opt-empty">{tx("Carregando…")}</p>}
         {changes && changes.length === 0 && <p className="opt-empty">{tx("Nada foi alterado ainda.")}</p>}

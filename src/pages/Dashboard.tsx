@@ -984,7 +984,7 @@ function ProfileView({
         )}
       </div>
 
-      <p className="cat-hint profile-screen__core-note">{tx("Seus dados pessoais (celular, e-mail, saúde) ficam guardados no IPAlpha, em Meus dados.")}</p>
+      <p className="cat-hint profile-screen__core-note">{tx("Seus dados pessoais (celular, e-mail, saúde) ficam guardados no Ipalpha, em Meus dados.")}</p>
 
       {switchError && <p className="message message--error">{switchError}</p>}
       {campSwitchError && <p className="message message--error">{campSwitchError}</p>}

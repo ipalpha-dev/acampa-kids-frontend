@@ -29,7 +29,7 @@ export default function IpalphaSignInButton({ busy, disabled, error, notice, onS
 
       <button type="button" className={styles.button} onClick={onStart} disabled={disabled || busy} aria-busy={busy || undefined}>
         <span>{busy ? t("login.ipalphaOpening") : t("login.ipalphaWith")}</span>
-        {!busy && <img className={styles.mark} src="/logo-mark-dark.png" alt="IPAlpha" width={2194} height={597} />}
+        {!busy && <img className={styles.mark} src="/logo-mark-dark.png" alt="Ipalpha" width={2194} height={597} />}
       </button>
 
       <div className={`${styles.feedback} ${message ? styles.feedbackOpen : ""}`} aria-live="polite">

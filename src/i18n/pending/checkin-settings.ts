@@ -265,11 +265,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Astuce : dans Google Maps, cliquez droit sur le lieu et copiez les coordonnées (vous pouvez coller les deux d'un coup dans Latitude), ou faites glisser le 📍 sur la carte. 200–500 m est un bon rayon.",
     de: "Tipp: Klicke in Google Maps mit der rechten Maustaste auf den Ort und kopiere die Koordinaten (du kannst beide auf einmal in das Feld Breitengrad einfügen), oder zieh die 📍 auf der Karte. 200–500 m sind ein guter Radius.",
   },
-  "↺ Adicionar padrão (IPAlpha Tamboré)": {
-    en: "↺ Add default (IPAlpha Tamboré)",
-    es: "↺ Añadir predeterminado (IPAlpha Tamboré)",
-    fr: "↺ Ajouter le défaut (IPAlpha Tamboré)",
-    de: "↺ Standard hinzufügen (IPAlpha Tamboré)",
+  "↺ Adicionar padrão (Ipalpha Tamboré)": {
+    en: "↺ Add default (Ipalpha Tamboré)",
+    es: "↺ Añadir predeterminado (Ipalpha Tamboré)",
+    fr: "↺ Ajouter le défaut (Ipalpha Tamboré)",
+    de: "↺ Standard hinzufügen (Ipalpha Tamboré)",
   },
   "Pontos salvos! A equipe já pode usar no dia da saída.": {
     en: "Points saved! Staff can already use them on departure day.",

@@ -27,11 +27,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Pour que l'équipe prenne bien soin de votre enfant et puisse vous joindre au besoin, le camp aimerait voir :",
     de: "Damit das Team gut für dein Kind sorgen und dich bei Bedarf erreichen kann, möchte das Camp Folgendes sehen:",
   },
-  "Fica guardado no IPAlpha, com todo o cuidado. Nada é compartilhado antes de você confirmar.": {
-    en: "It stays in IPAlpha, kept with care. Nothing is shared before you confirm.",
-    es: "Queda guardado en IPAlpha, con todo cuidado. No se comparte nada antes de que confirmes.",
-    fr: "Tout reste dans IPAlpha, conservé avec soin. Rien n'est partagé avant votre confirmation.",
-    de: "Es bleibt sorgfältig in IPAlpha aufbewahrt. Vor deiner Bestätigung wird nichts geteilt.",
+  "Fica guardado no Ipalpha, com todo o cuidado. Nada é compartilhado antes de você confirmar.": {
+    en: "It stays in Ipalpha, kept with care. Nothing is shared before you confirm.",
+    es: "Queda guardado en Ipalpha, con todo cuidado. No se comparte nada antes de que confirmes.",
+    fr: "Tout reste dans Ipalpha, conservé avec soin. Rien n'est partagé avant votre confirmation.",
+    de: "Es bleibt sorgfältig in Ipalpha aufbewahrt. Vor deiner Bestätigung wird nichts geteilt.",
   },
   "Confirmar e compartilhar": { en: "Confirm and share", es: "Confirmar y compartir", fr: "Confirmer et partager", de: "Bestätigen und teilen" },
   "Obrigado! Agora a equipe pode cuidar bem da sua criança e falar com você quando precisar.": {

@@ -8,7 +8,7 @@ function setup() {
   const onSelect = vi.fn();
   const onOther = vi.fn();
   const onDismiss = vi.fn();
-  const view = render(<IpalphaOneTap authOrigin={AUTH} clientId="acampa" entryPoint="web" title="Entrar com IPAlpha" onSelect={onSelect} onOther={onOther} onDismiss={onDismiss} />);
+  const view = render(<IpalphaOneTap authOrigin={AUTH} clientId="acampa" entryPoint="web" title="Entrar com Ipalpha" onSelect={onSelect} onOther={onOther} onDismiss={onDismiss} />);
   const frame = () => view.container.querySelector("iframe");
   const send = (data: Record<string, unknown>, origin = AUTH, source: Window | null = frame()?.contentWindow ?? null) =>
     act(() => {

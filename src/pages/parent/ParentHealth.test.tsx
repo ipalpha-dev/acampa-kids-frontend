@@ -59,7 +59,7 @@ describe("parent health (decision 52)", () => {
     expect(screen.getByRole("button", { name: /Editar/ })).toBeEnabled();
   });
 
-  it("when IPAlpha refuses this profile it says so gently — never 'nothing informed' — and offers no edit", async () => {
+  it("when Ipalpha refuses this profile it says so gently — never 'nothing informed' — and offers no edit", async () => {
     stubApi({ health: null, healthForbidden: true });
     render(<I18nProvider><ParentHomePage user={USER as never} token="tok" access={ACCESS} /></I18nProvider>);
     expect(await screen.findByText(/não estão disponíveis para o seu perfil agora/)).toBeInTheDocument();
@@ -67,8 +67,8 @@ describe("parent health (decision 52)", () => {
     expect(screen.getByRole("button", { name: /Editar/ })).toBeDisabled();
   });
 
-  it("an edit IPAlpha refuses (403) tells the family nothing was changed", async () => {
-    stubApi({}, () => Response.json({ error: { code: "CORE_FORBIDDEN", reason: "medicalForbidden", message: "O IPAlpha não permitiu esta operação para o seu perfil." } }, { status: 403 }));
+  it("an edit Ipalpha refuses (403) tells the family nothing was changed", async () => {
+    stubApi({}, () => Response.json({ error: { code: "CORE_FORBIDDEN", reason: "medicalForbidden", message: "O Ipalpha não permitiu esta operação para o seu perfil." } }, { status: 403 }));
     const onClose = vi.fn();
     const kid = { ...record(KID), name: "Ana Paz" } as unknown as Camper;
     render(<I18nProvider><AttentionEditDialog token="tok" open camper={kid} health={{ ...EMPTY_HEALTH }} generalNotes="" onClose={onClose} /></I18nProvider>);

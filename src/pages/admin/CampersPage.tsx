@@ -161,7 +161,7 @@ export default function CampersPage({ token, camp, camps, readOnly = false, lock
 
   async function handleDelete(k: Camper) {
     const first = k.name.split(" ")[0] || tx("esta criança");
-    if (!(await confirm({ emoji: "🏕️", title: tx("Tirar {name} do acampamento?", { name: first }), message: tx("A criança deixa de aparecer neste acampamento. O cadastro dela e da família no IPAlpha continua."), confirmLabel: tx("Tirar do acampamento"), danger: true }))) return;
+    if (!(await confirm({ emoji: "🏕️", title: tx("Tirar {name} do acampamento?", { name: first }), message: tx("A criança deixa de aparecer neste acampamento. O cadastro dela e da família no Ipalpha continua."), confirmLabel: tx("Tirar do acampamento"), danger: true }))) return;
     try {
       await withBusy(() => deleteCamper(token, k.id));
       navigate("/campers", { replace: true });

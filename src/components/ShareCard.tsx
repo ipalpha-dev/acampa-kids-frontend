@@ -102,7 +102,7 @@ export default function ShareCard({ token }: ShareCardProps) {
                   </li>
                 ))}
               </ul>
-              <p className={`cat-hint ${styles.calm}`}>{tx("Fica guardado no IPAlpha, com todo o cuidado. Nada é compartilhado antes de você confirmar.")}</p>
+              <p className={`cat-hint ${styles.calm}`}>{tx("Fica guardado no Ipalpha, com todo o cuidado. Nada é compartilhado antes de você confirmar.")}</p>
               <div className={`${styles.reveal} ${note && note.kind !== "error" ? styles.revealOpen : ""}`} role="status">
                 <p className={`message ${styles.note} ${done ? styles.noteDone : ""} ${styles.revealInner}`}>{note && note.kind !== "error" ? note.text : ""}</p>
               </div>

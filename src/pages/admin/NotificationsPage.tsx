@@ -56,7 +56,7 @@ function buildGroups(tx: Tx): NotifGroup[] {
           key: "enrolments",
           icon: ICONS.staff,
           title: tx("Boas-vindas da equipe"),
-          text: tx("Quando o app é liberado para a equipe (início do período de acesso) cada pessoa recebe, uma única vez, um SMS de boas-vindas com o link do app. Os papéis de cada pessoa (organização, saúde, check-in…) são definidos no IPAlpha."),
+          text: tx("Quando o app é liberado para a equipe (início do período de acesso) cada pessoa recebe, uma única vez, um SMS de boas-vindas com o link do app. Os papéis de cada pessoa (organização, saúde, check-in…) são definidos no Ipalpha."),
           welcome: "staff",
         },
         {
@@ -336,7 +336,7 @@ export default function NotificationsPage({ token }: NotificationsPageProps) {
         ))}
 
       <PageFooter>
-        {tx('Só recebe SMS quem tem celular no IPAlpha. O e-mail equivalente sai só para quem tem endereço. Os pais só recebem o que está em “Para os pais” (e as fotos publicadas) — nunca avisos de quarto, função ou cadastro da equipe.')}
+        {tx('Só recebe SMS quem tem celular no Ipalpha. O e-mail equivalente sai só para quem tem endereço. Os pais só recebem o que está em “Para os pais” (e as fotos publicadas) — nunca avisos de quarto, função ou cadastro da equipe.')}
       </PageFooter>
     </div>
   );

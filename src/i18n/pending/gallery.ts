@@ -152,11 +152,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Les photos de chaque moment apparaissent dans l'ordre où elles ont été prises.",
     de: "Die Fotos jedes Programmpunkts erscheinen in der Reihenfolge, in der sie aufgenommen wurden.",
   },
-  "Este acampamento ainda não tem edição no IPAlpha. O álbum começa quando ela existir.": {
-    en: "This camp has no edition in IPAlpha yet. The album starts once it exists.",
-    es: "Este campamento aún no tiene edición en IPAlpha. El álbum empieza cuando exista.",
-    fr: "Ce camp n'a pas encore d'édition dans IPAlpha. L'album commencera quand elle existera.",
-    de: "Für dieses Camp gibt es in IPAlpha noch keine Ausgabe. Das Album beginnt, sobald es sie gibt.",
+  "Este acampamento ainda não tem edição no Ipalpha. O álbum começa quando ela existir.": {
+    en: "This camp has no edition in Ipalpha yet. The album starts once it exists.",
+    es: "Este campamento aún no tiene edición en Ipalpha. El álbum empieza cuando exista.",
+    fr: "Ce camp n'a pas encore d'édition dans Ipalpha. L'album commencera quand elle existera.",
+    de: "Für dieses Camp gibt es in Ipalpha noch keine Ausgabe. Das Album beginnt, sobald es sie gibt.",
   },
   "O álbum deste acampamento ainda não começou. Assim que a equipe enviar as fotos, elas aparecem aqui.": {
     en: "This camp's album has not started yet. As soon as the team sends the photos, they will show up here.",
@@ -272,11 +272,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Créer l'album du camp",
     de: "Album des Camps anlegen",
   },
-  "Um álbum por ano, no IPAlpha. As fotos ficam guardadas lá; por aqui você envia e organiza.": {
-    en: "One album per year, in IPAlpha. The photos are kept there; here you send and organize them.",
-    es: "Un álbum por año, en IPAlpha. Las fotos se guardan allí; aquí las envías y organizas.",
-    fr: "Un album par an, dans IPAlpha. Les photos y sont conservées ; ici, vous les envoyez et les organisez.",
-    de: "Ein Album pro Jahr, in IPAlpha. Die Fotos werden dort aufbewahrt; hier schickst und ordnest du sie.",
+  "Um álbum por ano, no Ipalpha. As fotos ficam guardadas lá; por aqui você envia e organiza.": {
+    en: "One album per year, in Ipalpha. The photos are kept there; here you send and organize them.",
+    es: "Un álbum por año, en Ipalpha. Las fotos se guardan allí; aquí las envías y organizas.",
+    fr: "Un album par an, dans Ipalpha. Les photos y sont conservées ; ici, vous les envoyez et les organisez.",
+    de: "Ein Album pro Jahr, in Ipalpha. Die Fotos werden dort aufbewahrt; hier schickst und ordnest du sie.",
   },
   "Primeiro dia": {
     en: "First day",

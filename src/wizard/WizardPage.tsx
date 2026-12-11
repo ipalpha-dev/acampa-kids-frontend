@@ -317,7 +317,7 @@ function AdminsStep({ token, user }: { token: string; user: LoggedUser }) {
     <section className="wizard-card">
       <h2 className="wizard-card__title">{tx("🔑 Administradores")}</h2>
       <p className="admin-intro">
-        {tx("Quem serve na coordenação recebe esse papel no IPAlpha (Oikos). Depois é só mandar o link: a pessoa entra com o próprio celular, com um código por SMS.")}
+        {tx("Quem serve na coordenação recebe esse papel no Ipalpha (Oikos). Depois é só mandar o link: a pessoa entra com o próprio celular, com um código por SMS.")}
       </p>
       <AdminsEditor token={token} user={user} />
     </section>
@@ -768,7 +768,7 @@ function NotificationsGateCard({ token }: { token: string }) {
           onChange={(v) => void setAll(v)}
         />
       </div>
-      <p className="cat-hint">{tx("Os avisos saem por SMS e e-mail pelo IPAlpha; os textos são cuidados no portal de desenvolvedores do IPAlpha. Ligue-os aqui ou um a um em Notificações.")}</p>
+      <p className="cat-hint">{tx("Os avisos saem por SMS e e-mail pelo Ipalpha; os textos são cuidados no portal de desenvolvedores do Ipalpha. Ligue-os aqui ou um a um em Notificações.")}</p>
       {onCount > 0 && onCount < ALL_NOTIFICATION_KEYS.length && (
         <p className="message message--warn">{tx("{on} de {total} notificações ligadas.", { on: onCount, total: ALL_NOTIFICATION_KEYS.length })}</p>
       )}
@@ -787,7 +787,7 @@ function ConfigStep({ token }: { token: string }) {
       <section className="wizard-card">
         <h2 className="wizard-card__title">{tx("⚙️ Configurações importantes")}</h2>
         <p className="admin-intro">
-          {tx("As janelas de acesso e de check-in e os avisos. Quem serve em cada papel (organização, saúde, check-in…) é definido no IPAlpha. Cada card salva por si — nada precisa ser preenchido de uma vez.")}
+          {tx("As janelas de acesso e de check-in e os avisos. Quem serve em cada papel (organização, saúde, check-in…) é definido no Ipalpha. Cada card salva por si — nada precisa ser preenchido de uma vez.")}
         </p>
         {error && <p className="message message--error">{error}</p>}
       </section>

@@ -115,7 +115,7 @@ export default function LinkRequestsCard({ token }: LinkRequestsCardProps) {
                     <h3 className={styles.title}>{tx("{person} também cuida de {name}?", { person, name })}</h3>
                     <p className="cat-hint">
                       {tx(
-                        "A coordenação de {project} pediu para incluir {person} como outro responsável por {name}. Se você aceitar, {person} poderá acompanhar {name} no Acampa Kids e no IPAlpha, como você.",
+                        "A coordenação de {project} pediu para incluir {person} como outro responsável por {name}. Se você aceitar, {person} poderá acompanhar {name} no Acampa Kids e no Ipalpha, como você.",
                         {
                           project: r.projectName || "Acampa Kids",
                           person,

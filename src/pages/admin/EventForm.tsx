@@ -129,14 +129,14 @@ export default function EventForm({ token, event, defaultDate, busy, onSubmit, o
           row
           options={PRESENT_ROLES.map((r) => ({ key: r, icon: roleMeta(r).icon, title: tx(roleMeta(r).label) }))}
         />
-        <p className="cat-hint">{tx("Entram na agenda do IPAlpha de quem serve nestes perfis. A coordenação sempre entra.")}</p>
+        <p className="cat-hint">{tx("Entram na agenda do Ipalpha de quem serve nestes perfis. A coordenação sempre entra.")}</p>
       </div>
 
       {venue.venue && venue.places.length > 0 && (
         <div className="cat-field">
           <span className="cat-field__label">{tx("Onde acontece (opcional)")}</span>
           <PlacePicker label={tx("Onde acontece (opcional)")} places={venue.places} value={placeIds} onChange={setPlaceIds} known={event?.places} disabled={busy} />
-          <p className="cat-hint">{tx("Locais de {venue}, do cadastro de locais da igreja. Entram na agenda do IPAlpha.", { venue: venue.venue.name })}</p>
+          <p className="cat-hint">{tx("Locais de {venue}, do cadastro de locais da igreja. Entram na agenda do Ipalpha.", { venue: venue.venue.name })}</p>
         </div>
       )}
 

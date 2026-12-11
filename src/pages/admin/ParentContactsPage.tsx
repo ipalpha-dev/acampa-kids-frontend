@@ -207,7 +207,7 @@ export default function ParentContactsPage({ token }: ParentContactsPageProps) {
         )}
       </section>
 
-      <PageFooter>{tx("O celular vem do cadastro da pessoa no IPAlpha. Quem entra nesta lista passa a ter acesso ao app fora da janela da equipe (como a organização).")}</PageFooter>
+      <PageFooter>{tx("O celular vem do cadastro da pessoa no Ipalpha. Quem entra nesta lista passa a ter acesso ao app fora da janela da equipe (como a organização).")}</PageFooter>
 
       <StaffPicker
         open={pickerOpen}

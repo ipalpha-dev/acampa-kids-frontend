@@ -185,7 +185,7 @@ export default function App() {
 
   // IPAlpha in maintenance while signed in: a gentle toast, the camp keeps working with what is on the device
   useEffect(() => {
-    const onCoreDown = () => setCampToast(tx("O IPAlpha está em manutenção agora. O acampamento continua funcionando com o que já está no aparelho."));
+    const onCoreDown = () => setCampToast(tx("O Ipalpha está em manutenção agora. O acampamento continua funcionando com o que já está no aparelho."));
     window.addEventListener(CORE_UNAVAILABLE_EVENT, onCoreDown);
     return () => window.removeEventListener(CORE_UNAVAILABLE_EVENT, onCoreDown);
   }, [tx]);

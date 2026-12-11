@@ -23,7 +23,7 @@ interface ParentProfileProps {
 /** A gentle note when IPAlpha keeps a kind of data away from this role. */
 function InIpalphaNote() {
   const { tx } = useI18n();
-  return <p className="cat-hint">{tx("Esses dados ficam no IPAlpha, em Meus dados.")}</p>;
+  return <p className="cat-hint">{tx("Esses dados ficam no Ipalpha, em Meus dados.")}</p>;
 }
 
 /**
@@ -48,7 +48,7 @@ function KidPersonData({ token, kidId }: { token: string; kidId: string }) {
         <dt>{tx("Emergência")}</dt>
         <dd>
           {emergency.error ? (
-            <em className="staff-card__missing">{tx("no IPAlpha, em Meus dados")}</em>
+            <em className="staff-card__missing">{tx("no Ipalpha, em Meus dados")}</em>
           ) : emergencyShown.length > 0 ? (
             emergencyShown.join(" · ")
           ) : (
@@ -58,7 +58,7 @@ function KidPersonData({ token, kidId }: { token: string; kidId: string }) {
         <dt>{tx("Documentos")}</dt>
         <dd>
           {doc.error ? (
-            <em className="staff-card__missing">{tx("no IPAlpha, em Meus dados")}</em>
+            <em className="staff-card__missing">{tx("no Ipalpha, em Meus dados")}</em>
           ) : rg || cpf ? (
             [rg && tx("RG {n}", { n: rg }), cpf && tx("CPF {n}", { n: formatCpf(cpf) })].filter(Boolean).join(" · ")
           ) : (
@@ -118,7 +118,7 @@ function KidEmergency({ token, kid: { camper: k }, tabbed }: { token: string; ki
           </button>
         )}
       </div>
-      <p className="cat-hint">{tx("O contato de emergência e os documentos ficam no IPAlpha: você revisa em Meus dados. O convênio você edita em Início → Informações de saúde.")}</p>
+      <p className="cat-hint">{tx("O contato de emergência e os documentos ficam no Ipalpha: você revisa em Meus dados. O convênio você edita em Início → Informações de saúde.")}</p>
     </section>
   );
 }

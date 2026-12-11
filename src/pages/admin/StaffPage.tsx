@@ -145,7 +145,7 @@ export default function StaffPage({ token, camp, camps, readOnly = false }: Staf
     const res = await withBusy(() => registerStaff(token, input));
     if (res.staff.name) rememberPeople([{ personId: res.staff.id, name: res.staff.name, sex: input.sex ?? undefined }]);
     // the phone already belonged to someone in IPAlpha: that person joined, nothing was duplicated
-    if (!res.created) setToast(tx("Este celular já era de alguém no IPAlpha: essa pessoa entrou na equipe."));
+    if (!res.created) setToast(tx("Este celular já era de alguém no Ipalpha: essa pessoa entrou na equipe."));
     navigate(`/staff/${res.staff.id}`, { replace: true });
   }
 
@@ -176,7 +176,7 @@ export default function StaffPage({ token, camp, camps, readOnly = false }: Staf
   }
 
   async function handleDelete(member: Staff) {
-    if (!(await confirm({ emoji: "🗑️", title: tx("Tirar {name} da equipe?", { name: shownName(member.name) }), message: tx("A pessoa sai da equipe deste acampamento. O cadastro dela no IPAlpha continua."), confirmLabel: tx("Tirar da equipe"), danger: true }))) return;
+    if (!(await confirm({ emoji: "🗑️", title: tx("Tirar {name} da equipe?", { name: shownName(member.name) }), message: tx("A pessoa sai da equipe deste acampamento. O cadastro dela no Ipalpha continua."), confirmLabel: tx("Tirar da equipe"), danger: true }))) return;
     try {
       await withBusy(() => deleteStaff(token, member.id));
       navigate("/staff", { replace: true });

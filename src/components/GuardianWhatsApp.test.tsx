@@ -52,7 +52,7 @@ describe("GuardianWhatsApp — family contact without a health read", () => {
     expect(await screen.findByText("Não foi possível ver o contato agora.")).toBeInTheDocument();
   });
 
-  it("a role IPAlpha does not show the responsáveis gets a gentle note, never 'nobody'", async () => {
+  it("a role Ipalpha does not show the responsáveis gets a gentle note, never 'nobody'", async () => {
     stubApi({ status: 200, body: { camper: { id: "k1", name: "Ana Souza" }, responsibles: [], responsiblesHidden: true } });
     renderButton();
     fireEvent.click(screen.getByRole("button", { name: "Falar com a família de Ana" }));

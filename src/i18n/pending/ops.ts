@@ -31,19 +31,19 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
   "não disponível para o seu perfil": { en: "not available to your profile", es: "no disponible para tu perfil", fr: "pas disponible pour votre profil", de: "für dein Profil nicht verfügbar" },
   "🩺 Saúde: não disponível para o seu perfil.": { en: "🩺 Health: not available to your profile.", es: "🩺 Salud: no disponible para tu perfil.", fr: "🩺 Santé : pas disponible pour votre profil.", de: "🩺 Gesundheit: für dein Profil nicht verfügbar." },
   "Não disponível para o seu perfil agora": { en: "Not available to your profile right now", es: "No disponible para tu perfil ahora", fr: "Pas disponible pour votre profil pour le moment", de: "Für dein Profil gerade nicht verfügbar" },
-  "O IPAlpha não deixou salvar as informações de saúde pelo seu perfil. Nada foi alterado — fale com a coordenação, que pode ajudar.": {
-    en: "IPAlpha didn't let your profile save the health details. Nothing was changed — talk to the coordinators, they can help.",
-    es: "IPAlpha no permitió guardar la información de salud desde tu perfil. No se cambió nada: habla con la coordinación, puede ayudarte.",
-    fr: "IPAlpha n'a pas permis d'enregistrer les informations de santé depuis votre profil. Rien n'a été modifié — parlez-en à la coordination, elle peut vous aider.",
-    de: "IPAlpha hat das Speichern der Gesundheitsangaben über dein Profil nicht erlaubt. Es wurde nichts geändert – sprich mit der Lagerleitung, sie hilft gern.",
+  "O Ipalpha não deixou salvar as informações de saúde pelo seu perfil. Nada foi alterado — fale com a coordenação, que pode ajudar.": {
+    en: "Ipalpha didn't let your profile save the health details. Nothing was changed — talk to the coordinators, they can help.",
+    es: "Ipalpha no permitió guardar la información de salud desde tu perfil. No se cambió nada: habla con la coordinación, puede ayudarte.",
+    fr: "Ipalpha n'a pas permis d'enregistrer les informations de santé depuis votre profil. Rien n'a été modifié — parlez-en à la coordination, elle peut vous aider.",
+    de: "Ipalpha hat das Speichern der Gesundheitsangaben über dein Profil nicht erlaubt. Es wurde nichts geändert – sprich mit der Lagerleitung, sie hilft gern.",
   },
-  "Esses dados ficam no IPAlpha, em Meus dados.": { en: "These details live in IPAlpha, under My data.", es: "Estos datos están en IPAlpha, en Mis datos.", fr: "Ces informations se trouvent dans IPAlpha, dans Mes données.", de: "Diese Angaben findest du in IPAlpha unter Meine Daten." },
-  "no IPAlpha, em Meus dados": { en: "in IPAlpha, under My data", es: "en IPAlpha, en Mis datos", fr: "dans IPAlpha, dans Mes données", de: "in IPAlpha unter Meine Daten" },
+  "Esses dados ficam no Ipalpha, em Meus dados.": { en: "These details live in Ipalpha, under My data.", es: "Estos datos están en Ipalpha, en Mis datos.", fr: "Ces informations se trouvent dans Ipalpha, dans Mes données.", de: "Diese Angaben findest du in Ipalpha unter Meine Daten." },
+  "no Ipalpha, em Meus dados": { en: "in Ipalpha, under My data", es: "en Ipalpha, en Mis datos", fr: "dans Ipalpha, dans Mes données", de: "in Ipalpha unter Meine Daten" },
   "Ver contato de emergência e documentos": { en: "See emergency contact and documents", es: "Ver contacto de emergencia y documentos", fr: "Voir le contact d'urgence et les documents", de: "Notfallkontakt und Dokumente ansehen" },
-  "O contato de emergência e os documentos ficam no IPAlpha: você revisa em Meus dados. O convênio você edita em Início → Informações de saúde.": {
-    en: "The emergency contact and documents live in IPAlpha: you review them under My data. You edit the health plan in Home → Health information.",
-    es: "El contacto de emergencia y los documentos están en IPAlpha: los revisas en Mis datos. El seguro médico lo editas en Inicio → Información de salud.",
-    fr: "Le contact d'urgence et les documents se trouvent dans IPAlpha : vous les vérifiez dans Mes données. La mutuelle se modifie dans Accueil → Informations de santé.",
-    de: "Notfallkontakt und Dokumente findest du in IPAlpha: Du prüfst sie unter Meine Daten. Die Krankenversicherung bearbeitest du unter Start → Gesundheitsangaben.",
+  "O contato de emergência e os documentos ficam no Ipalpha: você revisa em Meus dados. O convênio você edita em Início → Informações de saúde.": {
+    en: "The emergency contact and documents live in Ipalpha: you review them under My data. You edit the health plan in Home → Health information.",
+    es: "El contacto de emergencia y los documentos están en Ipalpha: los revisas en Mis datos. El seguro médico lo editas en Inicio → Información de salud.",
+    fr: "Le contact d'urgence et les documents se trouvent dans Ipalpha : vous les vérifiez dans Mes données. La mutuelle se modifie dans Accueil → Informations de santé.",
+    de: "Notfallkontakt und Dokumente findest du in Ipalpha: Du prüfst sie unter Meine Daten. Die Krankenversicherung bearbeitest du unter Start → Gesundheitsangaben.",
   },
 };

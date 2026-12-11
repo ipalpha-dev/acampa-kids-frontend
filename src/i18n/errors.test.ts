@@ -18,14 +18,14 @@ describe("error texts — every error shown in the person's language", () => {
 
   it("the programme's schedule-api refusals read the same in the five languages (forbidden, retry, rejected)", () => {
     const forbidden = new ApiError(403, "SCHEDULE_FORBIDDEN", "Só quem coordena o acampamento pode alterar a programação. Nada foi alterado.");
-    const away = new ApiError(503, "SCHEDULE_UNAVAILABLE", "A agenda do IPAlpha não respondeu agora. Nada foi alterado — tente de novo em instantes.");
+    const away = new ApiError(503, "SCHEDULE_UNAVAILABLE", "A agenda do Ipalpha não respondeu agora. Nada foi alterado — tente de novo em instantes.");
     expect(errorText("pt", forbidden)).toBe(forbidden.message);
     expect(errorText("en", forbidden)).toBe("Only the camp coordination can change the programme. Nothing was changed.");
     expect(errorText("es", away)).toContain("No se cambió nada");
     expect(errorText("fr", away)).toContain("Rien n'a été modifié");
     expect(errorText("de", away)).toContain("nichts geändert");
     for (const code of ["SCHEDULE_REJECTED", "SCHEDULE_ENTRY_NOT_FOUND", "SCHEDULE_CONFLICT"]) {
-      for (const locale of ["en", "es", "fr", "de"] as const) expect(errorText(locale, new ApiError(400, code, "x"))).not.toMatch(/agenda do IPAlpha|Tente de novo/);
+      for (const locale of ["en", "es", "fr", "de"] as const) expect(errorText(locale, new ApiError(400, code, "x"))).not.toMatch(/agenda do Ipalpha|Tente de novo/);
     }
   });
 

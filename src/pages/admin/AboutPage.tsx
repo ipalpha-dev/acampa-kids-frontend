@@ -63,13 +63,13 @@ export default function AboutPage({ token }: AboutPageProps) {
         </dl>
         {error && <p className="message message--error">{error}</p>}
         <p className="cat-hint">
-          {tx("Só cópias no formato v{n} podem ser restauradas. Elas guardam apenas a operação do acampamento — nunca sessões nem dados pessoais, que ficam no IPAlpha.", { n: BACKUP_VERSION })}
+          {tx("Só cópias no formato v{n} podem ser restauradas. Elas guardam apenas a operação do acampamento — nunca sessões nem dados pessoais, que ficam no Ipalpha.", { n: BACKUP_VERSION })}
         </p>
       </section>
 
       <section className="cat-form">
         <h2 className="cat-form__title"><AiGlyph /> {tx("Uso de IA")}</h2>
-        <p className="cat-hint">{tx("A IA do Acampa passa pelo IPAlpha. O uso e o custo aparecem no Oikos, junto com o limite mensal do aplicativo.")}</p>
+        <p className="cat-hint">{tx("A IA do Acampa passa pelo Ipalpha. O uso e o custo aparecem no Oikos, junto com o limite mensal do aplicativo.")}</p>
       </section>
     </div>
   );

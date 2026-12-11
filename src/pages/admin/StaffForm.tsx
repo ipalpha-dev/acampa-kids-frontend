@@ -255,7 +255,7 @@ export default function StaffForm({ token, member, busy, onSubmit, onAddExisting
         <span className="cat-field__label">{tx("📝 Observações do acampamento")}</span>
         <textarea className="cat-input cat-input--area" rows={3} value={generalNotes} maxLength={500} disabled={busy} placeholder={tx("ex.: chega no sábado à tarde")} onChange={(e) => setGeneralNotes(e.target.value)} />
       </label>
-      <p className="cat-hint">{tx("Contato e saúde ficam no cadastro da pessoa no IPAlpha — quem cuida da equipe vê na página dela.")}</p>
+      <p className="cat-hint">{tx("Contato e saúde ficam no cadastro da pessoa no Ipalpha — quem cuida da equipe vê na página dela.")}</p>
     </>
   );
 
@@ -271,7 +271,7 @@ export default function StaffForm({ token, member, busy, onSubmit, onAddExisting
           }}
           disabled={busy}
           options={[
-            { key: "existing", icon: ICONS.chooseExisting, title: tx("Já está no IPAlpha"), subtitle: tx("Busque quem já faz parte da equipe do acampamento no IPAlpha.") },
+            { key: "existing", icon: ICONS.chooseExisting, title: tx("Já está no Ipalpha"), subtitle: tx("Busque quem já faz parte da equipe do acampamento no Ipalpha.") },
             { key: "new", icon: ICONS.createNew, title: tx("Cadastrar pessoa nova"), subtitle: tx("Nome e celular — é por ele que a pessoa entra no app.") },
           ]}
         />
@@ -289,14 +289,14 @@ export default function StaffForm({ token, member, busy, onSubmit, onAddExisting
             </div>
           ) : (
             <>
-              <SearchField value={query} onChange={setQuery} placeholder={tx("Digite o nome…")} aria-label={tx("Buscar pessoa no IPAlpha")} disabled={busy} autoFocus />
+              <SearchField value={query} onChange={setQuery} placeholder={tx("Digite o nome…")} aria-label={tx("Buscar pessoa no Ipalpha")} disabled={busy} autoFocus />
               {searchError && <p className="cat-hint cat-hint--error">{searchError}</p>}
               {query.trim().length < 2 ? (
                 <p className="cat-hint">{tx("Digite pelo menos 2 letras do nome.")}</p>
               ) : searching && found.length === 0 ? (
                 <p className="cat-hint">{tx("Buscando…")}</p>
               ) : found.length === 0 && !searchError ? (
-                <p className="cat-hint">{tx("Ninguém encontrado. Se a pessoa ainda não está no IPAlpha, use “Cadastrar pessoa nova”.")}</p>
+                <p className="cat-hint">{tx("Ninguém encontrado. Se a pessoa ainda não está no Ipalpha, use “Cadastrar pessoa nova”.")}</p>
               ) : (
                 <ul className={`picker__list ${css.results}`} role="listbox" aria-label={tx("Pessoas encontradas")}>
                   {found.map((p) => {
@@ -319,7 +319,7 @@ export default function StaffForm({ token, member, busy, onSubmit, onAddExisting
 
       {!editing && mode === "new" && (
         <section className={`form-box form-box--plain ${css.reveal}`} aria-labelledby="staff-new-title">
-          <h3 id="staff-new-title" className="form-box__title">{tx("👤 Pessoa nova no IPAlpha")}</h3>
+          <h3 id="staff-new-title" className="form-box__title">{tx("👤 Pessoa nova no Ipalpha")}</h3>
           <div className="cat-form__row staff-form__row">
             <label className="cat-field cat-field--grow">
               <span className="cat-field__label">{tx("Nome")}</span>

@@ -325,7 +325,7 @@ function DeleteCampDialog({ camp, token, onClose, onDeleted }: { camp: CampRow |
           <span className="sheet__handle" aria-hidden="true" />
           <h2 className="cat-form__title">{tx('Apagar "{label}"?', { label: camp.label })}</h2>
           <p className="cat-hint">
-            {tx("Isso apaga para sempre o que o acampamento guarda de {label}: a participação de {campers} acampante(s) e {staff} pessoa(s) da equipe (quartos, times, check-ins). Os cadastros das pessoas e o álbum de fotos continuam no IPAlpha. Não pode ser desfeito.", {
+            {tx("Isso apaga para sempre o que o acampamento guarda de {label}: a participação de {campers} acampante(s) e {staff} pessoa(s) da equipe (quartos, times, check-ins). Os cadastros das pessoas e o álbum de fotos continuam no Ipalpha. Não pode ser desfeito.", {
               campers: camp.counts.campers,
               staff: camp.counts.staff,
               label: camp.label,
@@ -349,8 +349,8 @@ function DeleteCampDialog({ camp, token, onClose, onDeleted }: { camp: CampRow |
           <h2 className="cat-form__title">{tx("Confirme o código")}</h2>
           <p className="cat-hint">
             {expiresAt
-              ? tx("Mandamos um código por SMS para o seu celular cadastrado no IPAlpha. Ele vale até {time}.", { time: new Date(expiresAt).toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" }) })
-              : tx("Mandamos um código por SMS para o seu celular cadastrado no IPAlpha.")}
+              ? tx("Mandamos um código por SMS para o seu celular cadastrado no Ipalpha. Ele vale até {time}.", { time: new Date(expiresAt).toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" }) })
+              : tx("Mandamos um código por SMS para o seu celular cadastrado no Ipalpha.")}
           </p>
           <OtpInput value={code} onChange={setCode} onComplete={(v) => void confirmDelete(v)} disabled={busy} autoFocus invalid={!!error} />
           {error && (

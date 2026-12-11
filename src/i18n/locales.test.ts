@@ -27,7 +27,7 @@ describe("German (de) locale", () => {
   });
 
   it("translates named keys and the literal tables", () => {
-    expect(translate("de", "login.ipalpha")).toBe("Mit IPAlpha anmelden");
+    expect(translate("de", "login.ipalpha")).toBe("Mit Ipalpha anmelden");
     expect(translate("de", "maintenance.title")).toBe("Wir räumen gerade das Camp auf!");
     expect(LITERALS["Cancelar"]?.de).toBe("Abbrechen");
   });

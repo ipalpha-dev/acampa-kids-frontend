@@ -6,23 +6,23 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Seule la coordination du camp peut modifier le programme. Rien n'a été modifié.",
     de: "Nur die Koordination des Camps kann das Programm ändern. Es wurde nichts geändert.",
   },
-  "A agenda do IPAlpha não respondeu agora. Nada foi alterado — tente de novo em instantes.": {
-    en: "The IPAlpha agenda did not answer just now. Nothing was changed — please try again in a moment.",
-    es: "La agenda de IPAlpha no respondió ahora. No se cambió nada: inténtalo de nuevo en un momento.",
-    fr: "L'agenda IPAlpha n'a pas répondu. Rien n'a été modifié — réessayez dans un instant.",
-    de: "Der IPAlpha-Kalender hat gerade nicht geantwortet. Es wurde nichts geändert – versuch es gleich noch einmal.",
+  "A agenda do Ipalpha não respondeu agora. Nada foi alterado — tente de novo em instantes.": {
+    en: "The Ipalpha agenda did not answer just now. Nothing was changed — please try again in a moment.",
+    es: "La agenda de Ipalpha no respondió ahora. No se cambió nada: inténtalo de nuevo en un momento.",
+    fr: "L'agenda Ipalpha n'a pas répondu. Rien n'a été modifié — réessayez dans un instant.",
+    de: "Der Ipalpha-Kalender hat gerade nicht geantwortet. Es wurde nichts geändert – versuch es gleich noch einmal.",
   },
-  "A agenda do IPAlpha não aceitou este momento. Confira o horário, os perfis e os locais.": {
-    en: "The IPAlpha agenda did not accept this moment. Check the time, the roles and the places.",
-    es: "La agenda de IPAlpha no aceptó este momento. Revisa el horario, los perfiles y los lugares.",
-    fr: "L'agenda IPAlpha n'a pas accepté ce moment. Vérifiez l'horaire, les rôles et les lieux.",
-    de: "Der IPAlpha-Kalender hat diesen Programmpunkt nicht angenommen. Prüf Uhrzeit, Rollen und Orte.",
+  "A agenda do Ipalpha não aceitou este momento. Confira o horário, os perfis e os locais.": {
+    en: "The Ipalpha agenda did not accept this moment. Check the time, the roles and the places.",
+    es: "La agenda de Ipalpha no aceptó este momento. Revisa el horario, los perfiles y los lugares.",
+    fr: "L'agenda Ipalpha n'a pas accepté ce moment. Vérifiez l'horaire, les rôles et les lieux.",
+    de: "Der Ipalpha-Kalender hat diesen Programmpunkt nicht angenommen. Prüf Uhrzeit, Rollen und Orte.",
   },
-  "Este momento não existe mais na agenda do IPAlpha.": {
-    en: "This moment no longer exists in the IPAlpha agenda.",
-    es: "Este momento ya no existe en la agenda de IPAlpha.",
-    fr: "Ce moment n'existe plus dans l'agenda IPAlpha.",
-    de: "Dieser Programmpunkt existiert im IPAlpha-Kalender nicht mehr.",
+  "Este momento não existe mais na agenda do Ipalpha.": {
+    en: "This moment no longer exists in the Ipalpha agenda.",
+    es: "Este momento ya no existe en la agenda de Ipalpha.",
+    fr: "Ce moment n'existe plus dans l'agenda Ipalpha.",
+    de: "Dieser Programmpunkt existiert im Ipalpha-Kalender nicht mehr.",
   },
   "A agenda mudou enquanto você editava. Tente de novo.": {
     en: "The agenda changed while you were editing. Try again.",
@@ -60,17 +60,17 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Ce profil n'est plus disponible pour vous.",
     de: "Dieses Profil steht dir nicht mehr zur Verfügung.",
   },
-  "O IPAlpha não permitiu isso para o seu perfil. Nada foi alterado.": {
-    en: "IPAlpha did not allow this for your profile. Nothing was changed.",
-    es: "IPAlpha no permitió esto para tu perfil. No se cambió nada.",
-    fr: "IPAlpha n'a pas autorisé cela pour votre profil. Rien n'a été modifié.",
-    de: "IPAlpha hat das für dein Profil nicht erlaubt. Es wurde nichts geändert.",
+  "O Ipalpha não permitiu isso para o seu perfil. Nada foi alterado.": {
+    en: "Ipalpha did not allow this for your profile. Nothing was changed.",
+    es: "Ipalpha no permitió esto para tu perfil. No se cambió nada.",
+    fr: "Ipalpha n'a pas autorisé cela pour votre profil. Rien n'a été modifié.",
+    de: "Ipalpha hat das für dein Profil nicht erlaubt. Es wurde nichts geändert.",
   },
-  "O IPAlpha não aceitou isso agora. Nada foi alterado.": {
-    en: "IPAlpha did not accept this right now. Nothing was changed.",
-    es: "IPAlpha no aceptó esto ahora. No se cambió nada.",
-    fr: "IPAlpha n'a pas accepté cela pour le moment. Rien n'a été modifié.",
-    de: "IPAlpha hat das gerade nicht angenommen. Es wurde nichts geändert.",
+  "O Ipalpha não aceitou isso agora. Nada foi alterado.": {
+    en: "Ipalpha did not accept this right now. Nothing was changed.",
+    es: "Ipalpha no aceptó esto ahora. No se cambió nada.",
+    fr: "Ipalpha n'a pas accepté cela pour le moment. Rien n'a été modifié.",
+    de: "Ipalpha hat das gerade nicht angenommen. Es wurde nichts geändert.",
   },
   "Só quem serve na coordenação pode fazer isso.": {
     en: "Only those who serve in the coordination can do this.",
@@ -90,11 +90,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Le camp est terminé. Nous vous attendons l'année prochaine !",
     de: "Das Camp ist vorbei. Wir freuen uns auf dich im nächsten Jahr!",
   },
-  "Você ainda não faz parte deste acampamento no IPAlpha.": {
-    en: "You are not part of this camp in IPAlpha yet.",
-    es: "Todavía no formas parte de este campamento en IPAlpha.",
-    fr: "Vous ne faites pas encore partie de ce camp dans IPAlpha.",
-    de: "Du gehörst in IPAlpha noch nicht zu diesem Camp.",
+  "Você ainda não faz parte deste acampamento no Ipalpha.": {
+    en: "You are not part of this camp in Ipalpha yet.",
+    es: "Todavía no formas parte de este campamento en Ipalpha.",
+    fr: "Vous ne faites pas encore partie de ce camp dans Ipalpha.",
+    de: "Du gehörst in Ipalpha noch nicht zu diesem Camp.",
   },
   "Digite um celular válido com DDD (ex.: (11) 98123-4567).": {
     en: "Enter a valid mobile number with area code (e.g. (11) 98123-4567).",
@@ -246,11 +246,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Cette personne est déjà dans ce camp.",
     de: "Diese Person ist schon in diesem Camp.",
   },
-  "Esta pessoa ainda não está nesta edição no IPAlpha.": {
-    en: "This person is not in this edition in IPAlpha yet.",
-    es: "Esta persona todavía no está en esta edición en IPAlpha.",
-    fr: "Cette personne n'est pas encore dans cette édition dans IPAlpha.",
-    de: "Diese Person ist in IPAlpha noch nicht in dieser Ausgabe.",
+  "Esta pessoa ainda não está nesta edição no Ipalpha.": {
+    en: "This person is not in this edition in Ipalpha yet.",
+    es: "Esta persona todavía no está en esta edición en Ipalpha.",
+    fr: "Cette personne n'est pas encore dans cette édition dans Ipalpha.",
+    de: "Diese Person ist in Ipalpha noch nicht in dieser Ausgabe.",
   },
   "Ainda não encontramos a edição {year} no Oikos. Peça com carinho à coordenação do projeto para criá-la por lá e tente de novo.": {
     en: "We haven't found the {year} edition in Oikos yet. Kindly ask the project's coordination to create it there, then try again.",
@@ -258,11 +258,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Nous n'avons pas encore trouvé l'édition {year} dans Oikos. Demandez gentiment à la coordination du projet de la créer, puis réessayez.",
     de: "Wir haben die Ausgabe {year} in Oikos noch nicht gefunden. Bitte die Projektkoordination freundlich, sie dort anzulegen, und versuch es dann noch einmal.",
   },
-  "O IPAlpha não confirmou o cadastro.": {
-    en: "IPAlpha did not confirm the registration.",
-    es: "IPAlpha no confirmó el registro.",
-    fr: "IPAlpha n'a pas confirmé l'inscription.",
-    de: "IPAlpha hat die Anmeldung nicht bestätigt.",
+  "O Ipalpha não confirmou o cadastro.": {
+    en: "Ipalpha did not confirm the registration.",
+    es: "Ipalpha no confirmó el registro.",
+    fr: "Ipalpha n'a pas confirmé l'inscription.",
+    de: "Ipalpha hat die Anmeldung nicht bestätigt.",
   },
   "O arquivo é grande demais.": {
     en: "The file is too large.",
@@ -336,11 +336,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Impossible d'envoyer le fichier. Réessayez.",
     de: "Die Datei konnte nicht gesendet werden. Versuch es noch einmal.",
   },
-  "O IPAlpha não respondeu como esperado. Tente de novo daqui a pouco.": {
-    en: "IPAlpha did not answer as expected. Try again in a little while.",
-    es: "IPAlpha no respondió como se esperaba. Inténtalo de nuevo en un rato.",
-    fr: "IPAlpha n'a pas répondu comme prévu. Réessayez dans un moment.",
-    de: "IPAlpha hat nicht wie erwartet geantwortet. Versuch es gleich noch einmal.",
+  "O Ipalpha não respondeu como esperado. Tente de novo daqui a pouco.": {
+    en: "Ipalpha did not answer as expected. Try again in a little while.",
+    es: "Ipalpha no respondió como se esperaba. Inténtalo de nuevo en un rato.",
+    fr: "Ipalpha n'a pas répondu comme prévu. Réessayez dans un moment.",
+    de: "Ipalpha hat nicht wie erwartet geantwortet. Versuch es gleich noch einmal.",
   },
   "A distribuição parou no meio. Tente de novo.": {
     en: "The distribution stopped halfway. Try again.",
@@ -361,11 +361,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Seules les personnes chargées des photos (photographie ou coordination) peuvent envoyer ou organiser l'album. Rien n'a été modifié.",
     de: "Nur wer sich um die Fotos kümmert (Fotografie oder Koordination), kann das Album füllen oder ordnen. Es wurde nichts geändert.",
   },
-  "O álbum deste ano ainda não está liberado para o Acampa no IPAlpha. Fale com a secretaria da igreja.": {
-    en: "This year's album is not yet open to Acampa in IPAlpha. Please talk to the church office.",
-    es: "El álbum de este año aún no está habilitado para Acampa en IPAlpha. Habla con la secretaría de la iglesia.",
-    fr: "L'album de cette année n'est pas encore ouvert à Acampa dans IPAlpha. Parlez-en au secrétariat de l'église.",
-    de: "Das Album dieses Jahres ist in IPAlpha noch nicht für Acampa freigegeben. Sprich bitte mit dem Gemeindebüro.",
+  "O álbum deste ano ainda não está liberado para o Acampa no Ipalpha. Fale com a secretaria da igreja.": {
+    en: "This year's album is not yet open to Acampa in Ipalpha. Please talk to the church office.",
+    es: "El álbum de este año aún no está habilitado para Acampa en Ipalpha. Habla con la secretaría de la iglesia.",
+    fr: "L'album de cette année n'est pas encore ouvert à Acampa dans Ipalpha. Parlez-en au secrétariat de l'église.",
+    de: "Das Album dieses Jahres ist in Ipalpha noch nicht für Acampa freigegeben. Sprich bitte mit dem Gemeindebüro.",
   },
   "Esta foto não está mais no álbum.": {
     en: "This photo is no longer in the album.",
@@ -373,11 +373,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Cette photo n'est plus dans l'album.",
     de: "Dieses Foto ist nicht mehr im Album.",
   },
-  "O álbum deste acampamento não existe mais no IPAlpha. Crie um novo álbum para continuar.": {
-    en: "This camp's album no longer exists in IPAlpha. Create a new album to continue.",
-    es: "El álbum de este campamento ya no existe en IPAlpha. Crea un álbum nuevo para continuar.",
-    fr: "L'album de ce camp n'existe plus dans IPAlpha. Créez un nouvel album pour continuer.",
-    de: "Das Album dieses Camps gibt es in IPAlpha nicht mehr. Leg ein neues Album an, um weiterzumachen.",
+  "O álbum deste acampamento não existe mais no Ipalpha. Crie um novo álbum para continuar.": {
+    en: "This camp's album no longer exists in Ipalpha. Create a new album to continue.",
+    es: "El álbum de este campamento ya no existe en Ipalpha. Crea un álbum nuevo para continuar.",
+    fr: "L'album de ce camp n'existe plus dans Ipalpha. Créez un nouvel album pour continuer.",
+    de: "Das Album dieses Camps gibt es in Ipalpha nicht mehr. Leg ein neues Album an, um weiterzumachen.",
   },
   "Este acampamento já tem um álbum.": {
     en: "This camp already has an album.",
@@ -403,11 +403,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Choisissez le premier et le dernier jour du camp.",
     de: "Wähle den ersten und den letzten Tag des Camps.",
   },
-  "A edição deste acampamento ainda não existe no IPAlpha.": {
-    en: "This camp's edition does not exist in IPAlpha yet.",
-    es: "La edición de este campamento aún no existe en IPAlpha.",
-    fr: "L'édition de ce camp n'existe pas encore dans IPAlpha.",
-    de: "Die Ausgabe dieses Camps gibt es in IPAlpha noch nicht.",
+  "A edição deste acampamento ainda não existe no Ipalpha.": {
+    en: "This camp's edition does not exist in Ipalpha yet.",
+    es: "La edición de este campamento aún no existe en Ipalpha.",
+    fr: "L'édition de ce camp n'existe pas encore dans Ipalpha.",
+    de: "Die Ausgabe dieses Camps gibt es in Ipalpha noch nicht.",
   },
   "Uma das fotos não pôde ser aberta. Nada deste lote foi enviado — tente sem ela.": {
     en: "One of the photos could not be opened. Nothing from this batch was sent — try without it.",
@@ -445,11 +445,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "Donnez un nom au moment (jusqu'à 120 caractères).",
     de: "Gib dem Programmpunkt einen Namen (bis 120 Zeichen).",
   },
-  "O álbum do IPAlpha não aceitou isso agora. Nada foi alterado.": {
-    en: "The IPAlpha album did not accept this right now. Nothing was changed.",
-    es: "El álbum de IPAlpha no aceptó esto ahora. No se cambió nada.",
-    fr: "L'album IPAlpha n'a pas accepté cela pour le moment. Rien n'a été modifié.",
-    de: "Das IPAlpha-Album hat das gerade nicht angenommen. Es wurde nichts geändert.",
+  "O álbum do Ipalpha não aceitou isso agora. Nada foi alterado.": {
+    en: "The Ipalpha album did not accept this right now. Nothing was changed.",
+    es: "El álbum de Ipalpha no aceptó esto ahora. No se cambió nada.",
+    fr: "L'album Ipalpha n'a pas accepté cela pour le moment. Rien n'a été modifié.",
+    de: "Das Ipalpha-Album hat das gerade nicht angenommen. Es wurde nichts geändert.",
   },
   "O álbum de fotos está descansando um instante. Tente de novo daqui a pouco.": {
     en: "The photo album is taking a short rest. Try again in a little while.",

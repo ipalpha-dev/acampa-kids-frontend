@@ -15,11 +15,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Il reste des questions à répondre avant d'enregistrer.",
     de: "Vor dem Speichern sind noch Fragen offen.",
   },
-  "O IPAlpha ainda está trabalhando nesta planilha. Espere um instante.": {
-    en: "IPAlpha is still working on this spreadsheet. Please wait a moment.",
-    es: "IPAlpha todavía está trabajando en esta planilla. Espera un momento.",
-    fr: "IPAlpha travaille encore sur ce tableau. Patientez un instant.",
-    de: "IPAlpha arbeitet noch an dieser Tabelle. Bitte einen Moment warten.",
+  "O Ipalpha ainda está trabalhando nesta planilha. Espere um instante.": {
+    en: "Ipalpha is still working on this spreadsheet. Please wait a moment.",
+    es: "Ipalpha todavía está trabajando en esta planilla. Espera un momento.",
+    fr: "Ipalpha travaille encore sur ce tableau. Patientez un instant.",
+    de: "Ipalpha arbeitet noch an dieser Tabelle. Bitte einen Moment warten.",
   },
   "Só quem começou esta importação pode continuá-la.": {
     en: "Only the person who started this import can continue it.",
@@ -27,11 +27,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Seule la personne qui a lancé cet import peut le poursuivre.",
     de: "Nur wer diesen Import begonnen hat, kann ihn fortsetzen.",
   },
-  "As linhas da planilha são apagadas do IPAlpha. O que já foi gravado continua salvo.": {
-    en: "The spreadsheet rows are removed from IPAlpha. What was already saved stays saved.",
-    es: "Las filas de la planilla se borran de IPAlpha. Lo que ya se guardó sigue guardado.",
-    fr: "Les lignes du tableau sont supprimées d'IPAlpha. Ce qui a déjà été enregistré le reste.",
-    de: "Die Zeilen der Tabelle werden aus IPAlpha entfernt. Bereits Gespeichertes bleibt erhalten.",
+  "As linhas da planilha são apagadas do Ipalpha. O que já foi gravado continua salvo.": {
+    en: "The spreadsheet rows are removed from Ipalpha. What was already saved stays saved.",
+    es: "Las filas de la planilla se borran de Ipalpha. Lo que ya se guardó sigue guardado.",
+    fr: "Les lignes du tableau sont supprimées d'Ipalpha. Ce qui a déjà été enregistré le reste.",
+    de: "Die Zeilen der Tabelle werden aus Ipalpha entfernt. Bereits Gespeichertes bleibt erhalten.",
   },
   "Se a criança tiver um 2º responsável, traga o nome e o celular dele em colunas próprias: ele é ligado à criança nesta importação.": {
     en: "If the child has a second guardian, bring their name and mobile in their own columns: they are linked to the child in this import.",
@@ -45,26 +45,26 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "{n} valeur(s) du tableau n'ont pas remplacé ce que quelqu'un avait déjà modifié à la main. Vous choisissez laquelle garder dans {list}.",
     de: "{n} Wert(e) aus der Tabelle haben nicht ersetzt, was jemand schon von Hand geändert hatte. In {list} entscheidest du, welcher bleibt.",
   },
-  "As linhas da planilha foram apagadas do IPAlpha. O que já tinha sido gravado continua salvo.": {
-    en: "The spreadsheet rows were removed from IPAlpha. What had already been saved stays saved.",
-    es: "Las filas de la planilla se borraron de IPAlpha. Lo que ya se había guardado sigue guardado.",
-    fr: "Les lignes du tableau ont été supprimées d'IPAlpha. Ce qui avait déjà été enregistré le reste.",
-    de: "Die Zeilen der Tabelle wurden aus IPAlpha entfernt. Bereits Gespeichertes bleibt erhalten.",
+  "As linhas da planilha foram apagadas do Ipalpha. O que já tinha sido gravado continua salvo.": {
+    en: "The spreadsheet rows were removed from Ipalpha. What had already been saved stays saved.",
+    es: "Las filas de la planilla se borraron de Ipalpha. Lo que ya se había guardado sigue guardado.",
+    fr: "Les lignes du tableau ont été supprimées d'Ipalpha. Ce qui avait déjà été enregistré le reste.",
+    de: "Die Zeilen der Tabelle wurden aus Ipalpha entfernt. Bereits Gespeichertes bleibt erhalten.",
   },
-  "O IPAlpha parou no meio da gravação. O que já foi gravado continua salvo — grave de novo para continuar de onde parou.": {
-    en: "IPAlpha stopped in the middle of saving. What was saved stays saved — save again to continue where it stopped.",
-    es: "IPAlpha se detuvo a mitad del guardado. Lo guardado sigue guardado: guarda de nuevo para continuar donde se detuvo.",
-    fr: "IPAlpha s'est arrêté en cours d'enregistrement. Ce qui est enregistré le reste — enregistrez à nouveau pour reprendre où il s'est arrêté.",
-    de: "IPAlpha hat mitten im Speichern angehalten. Gespeichertes bleibt erhalten — speichere erneut, um dort weiterzumachen.",
+  "O Ipalpha parou no meio da gravação. O que já foi gravado continua salvo — grave de novo para continuar de onde parou.": {
+    en: "Ipalpha stopped in the middle of saving. What was saved stays saved — save again to continue where it stopped.",
+    es: "Ipalpha se detuvo a mitad del guardado. Lo guardado sigue guardado: guarda de nuevo para continuar donde se detuvo.",
+    fr: "Ipalpha s'est arrêté en cours d'enregistrement. Ce qui est enregistré le reste — enregistrez à nouveau pour reprendre où il s'est arrêté.",
+    de: "Ipalpha hat mitten im Speichern angehalten. Gespeichertes bleibt erhalten — speichere erneut, um dort weiterzumachen.",
   },
-  "O IPAlpha não conseguiu ler esta planilha. Confira o arquivo e envie de novo.": {
-    en: "IPAlpha could not read this spreadsheet. Check the file and send it again.",
-    es: "IPAlpha no pudo leer esta planilla. Revisa el archivo y envíalo de nuevo.",
-    fr: "IPAlpha n'a pas pu lire ce tableau. Vérifiez le fichier et renvoyez-le.",
-    de: "IPAlpha konnte diese Tabelle nicht lesen. Prüfe die Datei und sende sie erneut.",
+  "O Ipalpha não conseguiu ler esta planilha. Confira o arquivo e envie de novo.": {
+    en: "Ipalpha could not read this spreadsheet. Check the file and send it again.",
+    es: "Ipalpha no pudo leer esta planilla. Revisa el archivo y envíalo de nuevo.",
+    fr: "Ipalpha n'a pas pu lire ce tableau. Vérifiez le fichier et renvoyez-le.",
+    de: "Ipalpha konnte diese Tabelle nicht lesen. Prüfe die Datei und sende sie erneut.",
   },
   "Continuar gravando": { en: "Continue saving", es: "Seguir guardando", fr: "Poursuivre l'enregistrement", de: "Weiter speichern" },
-  "Colunas que o IPAlpha não encontrou": { en: "Columns IPAlpha could not find", es: "Columnas que IPAlpha no encontró", fr: "Colonnes qu'IPAlpha n'a pas trouvées", de: "Spalten, die IPAlpha nicht gefunden hat" },
+  "Colunas que o Ipalpha não encontrou": { en: "Columns Ipalpha could not find", es: "Columnas que Ipalpha no encontró", fr: "Colonnes qu'Ipalpha n'a pas trouvées", de: "Spalten, die Ipalpha nicht gefunden hat" },
   "Coluna com {field}": { en: "Column with {field}", es: "Columna con {field}", fr: "Colonne avec {field}", de: "Spalte mit {field}" },
   "Escolha a coluna…": { en: "Choose the column…", es: "Elige la columna…", fr: "Choisissez la colonne…", de: "Spalte wählen…" },
   "Tipos de linha para conferir": { en: "Row types to check", es: "Tipos de fila para revisar", fr: "Types de ligne à vérifier", de: "Zeilenarten zum Prüfen" },
@@ -77,11 +77,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
   "Importar esta linha também": { en: "Import this row too", es: "Importar esta fila también", fr: "Importer aussi cette ligne", de: "Diese Zeile auch importieren" },
   "Não importar esta linha": { en: "Don't import this row", es: "No importar esta fila", fr: "Ne pas importer cette ligne", de: "Diese Zeile nicht importieren" },
   "Valores para corrigir": { en: "Values to fix", es: "Valores para corregir", fr: "Valeurs à corriger", de: "Werte zum Korrigieren" },
-  "Observações que o IPAlpha não conseguiu organizar": {
-    en: "Notes IPAlpha could not sort",
-    es: "Observaciones que IPAlpha no pudo organizar",
-    fr: "Remarques qu'IPAlpha n'a pas pu classer",
-    de: "Anmerkungen, die IPAlpha nicht zuordnen konnte",
+  "Observações que o Ipalpha não conseguiu organizar": {
+    en: "Notes Ipalpha could not sort",
+    es: "Observaciones que Ipalpha no pudo organizar",
+    fr: "Remarques qu'Ipalpha n'a pas pu classer",
+    de: "Anmerkungen, die Ipalpha nicht zuordnen konnte",
   },
   "{n} linha(s) têm observações que não couberam em nenhum campo. Onde guardamos?": {
     en: "{n} row(s) have notes that fit no field. Where should we keep them?",
@@ -89,14 +89,14 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "{n} ligne(s) ont des remarques qui ne vont dans aucun champ. Où les garder ?",
     de: "{n} Zeile(n) haben Anmerkungen, die in kein Feld passen. Wo sollen wir sie ablegen?",
   },
-  "Nas anotações de saúde (IPAlpha)": { en: "In the care notes (IPAlpha)", es: "En las notas de salud (IPAlpha)", fr: "Dans les notes de santé (IPAlpha)", de: "In den Gesundheitsnotizen (IPAlpha)" },
+  "Nas anotações de saúde (Ipalpha)": { en: "In the care notes (Ipalpha)", es: "En las notas de salud (Ipalpha)", fr: "Dans les notes de santé (Ipalpha)", de: "In den Gesundheitsnotizen (Ipalpha)" },
   "Não guardar": { en: "Don't keep them", es: "No guardar", fr: "Ne pas les garder", de: "Nicht speichern" },
   "Em {field}": { en: "In {field}", es: "En {field}", fr: "Dans {field}", de: "In {field}" },
-  "Mudar uma coluna faz o IPAlpha reler a planilha; suas escolhas continuam guardadas.": {
-    en: "Changing a column makes IPAlpha read the spreadsheet again; your choices stay saved.",
-    es: "Cambiar una columna hace que IPAlpha relea la planilla; tus elecciones siguen guardadas.",
-    fr: "Modifier une colonne fait relire le tableau par IPAlpha ; vos choix restent enregistrés.",
-    de: "Wenn du eine Spalte änderst, liest IPAlpha die Tabelle neu; deine Entscheidungen bleiben gespeichert.",
+  "Mudar uma coluna faz o Ipalpha reler a planilha; suas escolhas continuam guardadas.": {
+    en: "Changing a column makes Ipalpha read the spreadsheet again; your choices stay saved.",
+    es: "Cambiar una columna hace que Ipalpha relea la planilla; tus elecciones siguen guardadas.",
+    fr: "Modifier une colonne fait relire le tableau par Ipalpha ; vos choix restent enregistrés.",
+    de: "Wenn du eine Spalte änderst, liest Ipalpha die Tabelle neu; deine Entscheidungen bleiben gespeichert.",
   },
   "Para gravar, responda {n} pergunta(s) marcada(s) acima.": {
     en: "To save, answer the {n} question(s) marked above.",
@@ -133,35 +133,35 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
   },
 
   // ── persons-api failure reasons (decisions 75, 81) ──
-  "O IPAlpha não aceitou a inscrição desta pessoa no acampamento.": {
-    en: "IPAlpha did not accept this person's place in the camp.",
-    es: "IPAlpha no aceptó la inscripción de esta persona en el campamento.",
-    fr: "IPAlpha n'a pas accepté l'inscription de cette personne au camp.",
-    de: "IPAlpha hat die Anmeldung dieser Person zum Camp nicht angenommen.",
+  "O Ipalpha não aceitou a inscrição desta pessoa no acampamento.": {
+    en: "Ipalpha did not accept this person's place in the camp.",
+    es: "Ipalpha no aceptó la inscripción de esta persona en el campamento.",
+    fr: "Ipalpha n'a pas accepté l'inscription de cette personne au camp.",
+    de: "Ipalpha hat die Anmeldung dieser Person zum Camp nicht angenommen.",
   },
-  "O período de inscrições desta edição está fechado no IPAlpha, então a gravação parou. O que já foi gravado continua salvo — quando o período abrir, grave de novo para continuar.": {
-    en: "Sign-ups for this edition are closed in IPAlpha, so saving stopped. What was saved stays saved — when sign-ups open, save again to continue.",
-    es: "Las inscripciones de esta edición están cerradas en IPAlpha, así que el guardado se detuvo. Lo guardado sigue guardado — cuando se abran, guarda de nuevo para continuar.",
-    fr: "Les inscriptions de cette édition sont fermées dans IPAlpha, l'enregistrement s'est donc arrêté. Ce qui a été enregistré reste enregistré — quand elles rouvriront, enregistrez à nouveau pour continuer.",
-    de: "Die Anmeldungen für diese Ausgabe sind in IPAlpha geschlossen, deshalb wurde das Speichern angehalten. Bereits Gespeichertes bleibt — wenn die Anmeldung öffnet, speichere erneut, um fortzufahren.",
+  "O período de inscrições desta edição está fechado no Ipalpha, então a gravação parou. O que já foi gravado continua salvo — quando o período abrir, grave de novo para continuar.": {
+    en: "Sign-ups for this edition are closed in Ipalpha, so saving stopped. What was saved stays saved — when sign-ups open, save again to continue.",
+    es: "Las inscripciones de esta edición están cerradas en Ipalpha, así que el guardado se detuvo. Lo guardado sigue guardado — cuando se abran, guarda de nuevo para continuar.",
+    fr: "Les inscriptions de cette édition sont fermées dans Ipalpha, l'enregistrement s'est donc arrêté. Ce qui a été enregistré reste enregistré — quand elles rouvriront, enregistrez à nouveau pour continuer.",
+    de: "Die Anmeldungen für diese Ausgabe sind in Ipalpha geschlossen, deshalb wurde das Speichern angehalten. Bereits Gespeichertes bleibt — wenn die Anmeldung öffnet, speichere erneut, um fortzufahren.",
   },
-  "Seu perfil no IPAlpha não pode mais inscrever pessoas nesta edição, então a gravação parou. O que já foi gravado continua salvo — confira seu acesso com a coordenação e grave de novo.": {
-    en: "Your IPAlpha profile can no longer sign people up for this edition, so saving stopped. What was saved stays saved — check your access with the coordination and save again.",
-    es: "Tu perfil en IPAlpha ya no puede inscribir personas en esta edición, así que el guardado se detuvo. Lo guardado sigue guardado — revisa tu acceso con la coordinación y guarda de nuevo.",
-    fr: "Votre profil IPAlpha ne peut plus inscrire de personnes dans cette édition, l'enregistrement s'est donc arrêté. Ce qui a été enregistré reste enregistré — vérifiez votre accès avec la coordination et enregistrez à nouveau.",
-    de: "Dein IPAlpha-Profil kann für diese Ausgabe keine Personen mehr anmelden, deshalb wurde das Speichern angehalten. Bereits Gespeichertes bleibt — kläre deinen Zugang mit der Koordination und speichere erneut.",
+  "Seu perfil no Ipalpha não pode mais inscrever pessoas nesta edição, então a gravação parou. O que já foi gravado continua salvo — confira seu acesso com a coordenação e grave de novo.": {
+    en: "Your Ipalpha profile can no longer sign people up for this edition, so saving stopped. What was saved stays saved — check your access with the coordination and save again.",
+    es: "Tu perfil en Ipalpha ya no puede inscribir personas en esta edición, así que el guardado se detuvo. Lo guardado sigue guardado — revisa tu acceso con la coordinación y guarda de nuevo.",
+    fr: "Votre profil Ipalpha ne peut plus inscrire de personnes dans cette édition, l'enregistrement s'est donc arrêté. Ce qui a été enregistré reste enregistré — vérifiez votre accès avec la coordination et enregistrez à nouveau.",
+    de: "Dein Ipalpha-Profil kann für diese Ausgabe keine Personen mehr anmelden, deshalb wurde das Speichern angehalten. Bereits Gespeichertes bleibt — kläre deinen Zugang mit der Koordination und speichere erneut.",
   },
-  "O IPAlpha não aceitou mais inscrições nesta edição do acampamento. O que já foi gravado continua salvo. Fale com quem cuida do IPAlpha.": {
-    en: "IPAlpha no longer accepted sign-ups for this camp edition. What was saved stays saved. Talk to whoever looks after IPAlpha.",
-    es: "IPAlpha ya no aceptó inscripciones en esta edición del campamento. Lo guardado sigue guardado. Habla con quien cuida de IPAlpha.",
-    fr: "IPAlpha n'a plus accepté d'inscriptions pour cette édition du camp. Ce qui a été enregistré reste enregistré. Parlez à la personne qui s'occupe d'IPAlpha.",
-    de: "IPAlpha hat für diese Camp-Ausgabe keine Anmeldungen mehr angenommen. Bereits Gespeichertes bleibt. Sprich mit der Person, die IPAlpha betreut.",
+  "O Ipalpha não aceitou mais inscrições nesta edição do acampamento. O que já foi gravado continua salvo. Fale com quem cuida do Ipalpha.": {
+    en: "Ipalpha no longer accepted sign-ups for this camp edition. What was saved stays saved. Talk to whoever looks after Ipalpha.",
+    es: "Ipalpha ya no aceptó inscripciones en esta edición del campamento. Lo guardado sigue guardado. Habla con quien cuida de Ipalpha.",
+    fr: "Ipalpha n'a plus accepté d'inscriptions pour cette édition du camp. Ce qui a été enregistré reste enregistré. Parlez à la personne qui s'occupe d'Ipalpha.",
+    de: "Ipalpha hat für diese Camp-Ausgabe keine Anmeldungen mehr angenommen. Bereits Gespeichertes bleibt. Sprich mit der Person, die Ipalpha betreut.",
   },
-  "O IPAlpha não conseguiu terminar esta importação. O que já foi gravado continua salvo. Fale com quem cuida do IPAlpha.": {
-    en: "IPAlpha could not finish this import. What was saved stays saved. Talk to whoever looks after IPAlpha.",
-    es: "IPAlpha no pudo terminar esta importación. Lo guardado sigue guardado. Habla con quien cuida de IPAlpha.",
-    fr: "IPAlpha n'a pas pu terminer cet import. Ce qui a été enregistré reste enregistré. Parlez à la personne qui s'occupe d'IPAlpha.",
-    de: "IPAlpha konnte diesen Import nicht abschließen. Bereits Gespeichertes bleibt. Sprich mit der Person, die IPAlpha betreut.",
+  "O Ipalpha não conseguiu terminar esta importação. O que já foi gravado continua salvo. Fale com quem cuida do Ipalpha.": {
+    en: "Ipalpha could not finish this import. What was saved stays saved. Talk to whoever looks after Ipalpha.",
+    es: "Ipalpha no pudo terminar esta importación. Lo guardado sigue guardado. Habla con quien cuida de Ipalpha.",
+    fr: "Ipalpha n'a pas pu terminer cet import. Ce qui a été enregistré reste enregistré. Parlez à la personne qui s'occupe d'Ipalpha.",
+    de: "Ipalpha konnte diesen Import nicht abschließen. Bereits Gespeichertes bleibt. Sprich mit der Person, die Ipalpha betreut.",
   },
 
   // ── decision 78: values a manual edit kept aside ──

@@ -173,7 +173,7 @@ export default function DistributeRoomsDialog({ open, bedrooms, campers, staff, 
               onChange={pickMode}
               options={[
                 { key: "auto", icon: ICONS.organizer, title: tx("Automático") },
-                agesKnown ? { key: "ages", icon: ICONS.ageGroups, title: tx("Por idade e sexo") } : { key: "ages", icon: ICONS.ageGroups, title: tx("Por sexo"), subtitle: tx("As idades virão do IPAlpha quando estiverem disponíveis.") },
+                agesKnown ? { key: "ages", icon: ICONS.ageGroups, title: tx("Por idade e sexo") } : { key: "ages", icon: ICONS.ageGroups, title: tx("Por sexo"), subtitle: tx("As idades virão do Ipalpha quando estiverem disponíveis.") },
               ]}
             />
             {kidsMode === "ages" && slice && <AgeSliceEditor slice={agesKnown ? slice : { ...slice, allAges: true }} onChange={setSlice} rooms={kidRooms} campers={campers} ageMin={ageMin} ageMax={ageMax} agesKnown={agesKnown} />}
@@ -365,7 +365,7 @@ function AgeSliceEditor({ slice, onChange, rooms, campers, ageMin, ageMax, agesK
         )}
         <em className="distribute__slice-count">{count} {count === 1 ? tx("criança") : tx("crianças")}</em>
       </div>
-      {!agesKnown && <p className={`cat-hint ${css.agesHint}`}>{tx("As idades ainda não vêm do IPAlpha: por enquanto a distribuição usa o sexo e as preferências de quarto. Quando estiverem disponíveis, dá para separar por idade aqui.")}</p>}
+      {!agesKnown && <p className={`cat-hint ${css.agesHint}`}>{tx("As idades ainda não vêm do Ipalpha: por enquanto a distribuição usa o sexo e as preferências de quarto. Quando estiverem disponíveis, dá para separar por idade aqui.")}</p>}
       <div ref={area} className="chip-group distribute__rooms" onPointerDown={areaPointerDown} title={tx("Arraste na área para selecionar vários quartos")}>
         {wingRooms.map((r) => {
           const on = slice.roomIds.includes(r.id);

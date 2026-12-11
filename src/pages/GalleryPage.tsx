@@ -228,7 +228,7 @@ export default function GalleryPage({ token, canManage, parentMode = false }: Ga
         </div>
       )}
 
-      {state && !state.edition && <Empty icon={ICONS.noPhotos} text={tx("Este acampamento ainda não tem edição no IPAlpha. O álbum começa quando ela existir.")} />}
+      {state && !state.edition && <Empty icon={ICONS.noPhotos} text={tx("Este acampamento ainda não tem edição no Ipalpha. O álbum começa quando ela existir.")} />}
 
       {state?.edition && !album && (manage ? <CreateAlbum token={token} onCreated={() => setReload((n) => n + 1)} /> : <Empty icon={ICONS.noPhotos} text={tx("O álbum deste acampamento ainda não começou. Assim que a equipe enviar as fotos, elas aparecem aqui.")} />)}
 
@@ -378,7 +378,7 @@ function CreateAlbum({ token, onCreated }: { token: string; onCreated: () => voi
   return (
     <form className={`${css.card} ${css.create}`} onSubmit={submit}>
       <h2 className={css.cardTitle}>{tx("Criar o álbum do acampamento")}</h2>
-      <p className="cat-hint">{tx("Um álbum por ano, no IPAlpha. As fotos ficam guardadas lá; por aqui você envia e organiza.")}</p>
+      <p className="cat-hint">{tx("Um álbum por ano, no Ipalpha. As fotos ficam guardadas lá; por aqui você envia e organiza.")}</p>
       <div className={css.dates}>
         <label className="cat-field">
           <span className="cat-field__label">{tx("Primeiro dia")}</span>

@@ -257,7 +257,7 @@ export default function HealthEditDialog({ token, open, camperId, name, health, 
         <header className="attention-sheet__head">
           <span className="attention-sheet__handle" aria-hidden="true" />
           <h2 className="cat-form__title">{tx("🩺 Saúde de {name}", { name: name.split(" ")[0] || tx("a criança") })}</h2>
-          <p className="cat-hint">{tx("Fica guardado no IPAlpha, com o cuidado que essas informações pedem. O histórico registra só quais campos mudaram, quem e quando.")}</p>
+          <p className="cat-hint">{tx("Fica guardado no Ipalpha, com o cuidado que essas informações pedem. O histórico registra só quais campos mudaram, quem e quando.")}</p>
         </header>
 
         <div className="attention-sheet__body">

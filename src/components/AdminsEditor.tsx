@@ -53,7 +53,7 @@ export default function AdminsEditor({ token, user }: AdminsEditorProps) {
           ))}
         </ul>
       )}
-      <p className="cat-hint">{tx("Quem serve na coordenação é definido no IPAlpha (Oikos → Projetos → Acampa Kids → Papéis).")}</p>
+      <p className="cat-hint">{tx("Quem serve na coordenação é definido no Ipalpha (Oikos → Projetos → Acampa Kids → Papéis).")}</p>
       {info?.appUrl && (
         <div className="cat-form__actions">
           <button type="button" className="button button--secondary" onClick={() => void copyLink()}>

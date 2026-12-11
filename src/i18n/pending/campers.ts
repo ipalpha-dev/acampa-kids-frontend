@@ -337,11 +337,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Fréquente une église",
     de: "Besucht eine Kirche",
   },
-  "ex.: IPAlpha": {
-    en: "e.g. IPAlpha",
-    es: "ej.: IPAlpha",
-    fr: "ex. : IPAlpha",
-    de: "z. B. IPAlpha",
+  "ex.: Ipalpha": {
+    en: "e.g. Ipalpha",
+    es: "ej.: Ipalpha",
+    fr: "ex. : Ipalpha",
+    de: "z. B. Ipalpha",
   },
   "ex.: Davi Modelo": {
     en: "e.g. Davi Modelo",

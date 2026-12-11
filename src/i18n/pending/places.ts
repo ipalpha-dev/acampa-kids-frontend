@@ -212,11 +212,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Où cela se passe (facultatif)",
     de: "Wo es stattfindet (optional)",
   },
-  "Locais de {venue}, do cadastro de locais da igreja. Entram na agenda do IPAlpha.": {
-    en: "Places of {venue}, from the church's list of places. They go into the IPAlpha agenda.",
-    es: "Lugares de {venue}, del catálogo de lugares de la iglesia. Entran en la agenda de IPAlpha.",
-    fr: "Lieux de {venue}, du catalogue des lieux de l'église. Ils entrent dans l'agenda IPAlpha.",
-    de: "Orte von {venue} aus dem Ortsverzeichnis der Gemeinde. Sie erscheinen im IPAlpha-Kalender.",
+  "Locais de {venue}, do cadastro de locais da igreja. Entram na agenda do Ipalpha.": {
+    en: "Places of {venue}, from the church's list of places. They go into the Ipalpha agenda.",
+    es: "Lugares de {venue}, del catálogo de lugares de la iglesia. Entran en la agenda de Ipalpha.",
+    fr: "Lieux de {venue}, du catalogue des lieux de l'église. Ils entrent dans l'agenda Ipalpha.",
+    de: "Orte von {venue} aus dem Ortsverzeichnis der Gemeinde. Sie erscheinen im Ipalpha-Kalender.",
   },
   "Escolha primeiro o local do acampamento.": {
     en: "First pick the camp venue.",

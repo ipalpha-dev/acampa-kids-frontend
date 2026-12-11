@@ -30,14 +30,14 @@ export function linkRequestErrorMessage(tx: Tx, err: unknown): string {
     case "requestPending":
       return tx("Já existe um pedido para esta pessoa esperando a resposta da família.");
     case "noCurrentResponsible":
-      return tx("Esta criança ainda não tem um responsável para aceitar o pedido. Fale com quem cuida do IPAlpha.");
+      return tx("Esta criança ainda não tem um responsável para aceitar o pedido. Fale com quem cuida do Ipalpha.");
     case "cannotLinkSelf":
       return tx("Você não pode pedir para incluir a si mesmo.");
     case "notAMinor":
     case "missingBirthDate":
-      return tx("O IPAlpha só liga responsáveis a crianças com data de nascimento e menores de 18 anos.");
+      return tx("O Ipalpha só liga responsáveis a crianças com data de nascimento e menores de 18 anos.");
     case "outsideWindow":
-      return tx("O período de inscrições desta edição está fechado no IPAlpha.");
+      return tx("O período de inscrições desta edição está fechado no Ipalpha.");
     case "noGrant":
     case "roleNotHeld":
     case "COORDINATION_REQUIRED":
@@ -49,9 +49,9 @@ export function linkRequestErrorMessage(tx: Tx, err: unknown): string {
     case "OFFLINE":
       return tx("Sem conexão com o servidor. Verifique a internet e tente de novo.");
     case "IPALPHA_UNAVAILABLE":
-      return tx("O IPAlpha está em manutenção agora. Tente de novo daqui a pouco.");
+      return tx("O Ipalpha está em manutenção agora. Tente de novo daqui a pouco.");
     default:
-      return tx("O IPAlpha não criou este pedido agora. Tente de novo.");
+      return tx("O Ipalpha não criou este pedido agora. Tente de novo.");
   }
 }
 
@@ -108,7 +108,7 @@ export default function LinkRequestDialog({ token, open, camperId, camperName, o
             <h2 className="cat-form__title">
               <ParentIcon size={24} /> {tx("Pedido enviado")}
             </h2>
-            <p className="cat-hint">{tx("A família de {name} vai ver o pedido no Acampa Kids e no IPAlpha. Quando um responsável aceitar, {person} também passa a cuidar de {name} por aqui. O pedido vale por 30 dias.", { name: first, person: name.trim().split(" ")[0] })}</p>
+            <p className="cat-hint">{tx("A família de {name} vai ver o pedido no Acampa Kids e no Ipalpha. Quando um responsável aceitar, {person} também passa a cuidar de {name} por aqui. O pedido vale por 30 dias.", { name: first, person: name.trim().split(" ")[0] })}</p>
             <div className="cat-form__actions">
               <button type="button" className="button button--primary" onClick={onClose}>
                 {tx("Fechar")}
@@ -120,7 +120,7 @@ export default function LinkRequestDialog({ token, open, camperId, camperName, o
             <h2 className="cat-form__title">
               <ParentIcon size={24} /> {tx("Mais alguém cuida de {name}?", { name: first })}
             </h2>
-            <p className="cat-hint">{tx("Vamos pedir à família de {name}: quando um responsável aceitar, esta pessoa também passa a cuidar de {name} no IPAlpha e no Acampa Kids. Nada é compartilhado antes disso.", { name: first })}</p>
+            <p className="cat-hint">{tx("Vamos pedir à família de {name}: quando um responsável aceitar, esta pessoa também passa a cuidar de {name} no Ipalpha e no Acampa Kids. Nada é compartilhado antes disso.", { name: first })}</p>
             <label className="cat-field cat-field--grow">
               <span className="cat-field__label">{tx("Nome do responsável")}</span>
               <input className="cat-input" value={name} maxLength={100} disabled={busy} placeholder={tx("ex.: Daniela Sparvoli")} onChange={(e) => setName(e.target.value)} />

@@ -32,39 +32,39 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     de: "Zu viele Versuche, deshalb ist das Konto zur Sicherheit gesperrt. Warte {n} Minute(n) und versuch es noch einmal.",
   },
   "Boas-vindas! 🎉": { en: "Welcome! 🎉", es: "¡Bienvenida! 🎉", fr: "Bienvenue ! 🎉", de: "Willkommen! 🎉" },
-  "Seus dados pessoais (celular, e-mail, saúde) ficam guardados no IPAlpha, em Meus dados.": {
-    en: "Your personal data (phone, email, health) is kept in IPAlpha, under My data.",
-    es: "Tus datos personales (celular, correo, salud) se guardan en IPAlpha, en Mis datos.",
-    fr: "Vos données personnelles (téléphone, e-mail, santé) sont conservées dans IPAlpha, dans Mes données.",
-    de: "Deine persönlichen Daten (Handy, E-Mail, Gesundheit) liegen in IPAlpha unter Meine Daten.",
+  "Seus dados pessoais (celular, e-mail, saúde) ficam guardados no Ipalpha, em Meus dados.": {
+    en: "Your personal data (phone, email, health) is kept in Ipalpha, under My data.",
+    es: "Tus datos personales (celular, correo, salud) se guardan en Ipalpha, en Mis datos.",
+    fr: "Vos données personnelles (téléphone, e-mail, santé) sont conservées dans Ipalpha, dans Mes données.",
+    de: "Deine persönlichen Daten (Handy, E-Mail, Gesundheit) liegen in Ipalpha unter Meine Daten.",
   },
   "Versão {version}": { en: "Version {version}", es: "Versión {version}", fr: "Version {version}", de: "Version {version}" },
 
   // ── roles live in IPAlpha ──
-  "Quem serve na coordenação é definido no IPAlpha (Oikos → Projetos → Acampa Kids → Papéis).": {
-    en: "Who serves in the coordination is set in IPAlpha (Oikos → Projects → Acampa Kids → Roles).",
-    es: "Quién sirve en la coordinación se define en IPAlpha (Oikos → Proyectos → Acampa Kids → Papeles).",
-    fr: "Qui sert dans la coordination se définit dans IPAlpha (Oikos → Projets → Acampa Kids → Rôles).",
-    de: "Wer in der Koordination dient, wird in IPAlpha festgelegt (Oikos → Projekte → Acampa Kids → Rollen).",
+  "Quem serve na coordenação é definido no Ipalpha (Oikos → Projetos → Acampa Kids → Papéis).": {
+    en: "Who serves in the coordination is set in Ipalpha (Oikos → Projects → Acampa Kids → Roles).",
+    es: "Quién sirve en la coordinación se define en Ipalpha (Oikos → Proyectos → Acampa Kids → Papeles).",
+    fr: "Qui sert dans la coordination se définit dans Ipalpha (Oikos → Projets → Acampa Kids → Rôles).",
+    de: "Wer in der Koordination dient, wird in Ipalpha festgelegt (Oikos → Projekte → Acampa Kids → Rollen).",
   },
   "Copiar link do app": { en: "Copy the app link", es: "Copiar el enlace de la app", fr: "Copier le lien de l'appli", de: "App-Link kopieren" },
-  "Quem ajuda no check-in é quem tem o papel “Check-in na igreja” no IPAlpha (Oikos → Projetos → Acampa Kids). Durante a janela, essas pessoas veem todas as crianças.": {
-    en: "The check-in helpers are whoever holds the “Church check-in” role in IPAlpha (Oikos → Projects → Acampa Kids). During the window they see every child.",
-    es: "Quien ayuda en el check-in es quien tiene el papel “Check-in en la iglesia” en IPAlpha (Oikos → Proyectos → Acampa Kids). Durante la ventana ven a todos los niños.",
-    fr: "Les aides à l'accueil sont les personnes ayant le rôle « Accueil à l'église » dans IPAlpha (Oikos → Projets → Acampa Kids). Pendant la fenêtre, elles voient tous les enfants.",
-    de: "Beim Check-in helfen alle mit der Rolle „Check-in in der Kirche“ in IPAlpha (Oikos → Projekte → Acampa Kids). Während des Zeitfensters sehen sie alle Kinder.",
+  "Quem ajuda no check-in é quem tem o papel “Check-in na igreja” no Ipalpha (Oikos → Projetos → Acampa Kids). Durante a janela, essas pessoas veem todas as crianças.": {
+    en: "The check-in helpers are whoever holds the “Church check-in” role in Ipalpha (Oikos → Projects → Acampa Kids). During the window they see every child.",
+    es: "Quien ayuda en el check-in es quien tiene el papel “Check-in en la iglesia” en Ipalpha (Oikos → Proyectos → Acampa Kids). Durante la ventana ven a todos los niños.",
+    fr: "Les aides à l'accueil sont les personnes ayant le rôle « Accueil à l'église » dans Ipalpha (Oikos → Projets → Acampa Kids). Pendant la fenêtre, elles voient tous les enfants.",
+    de: "Beim Check-in helfen alle mit der Rolle „Check-in in der Kirche“ in Ipalpha (Oikos → Projekte → Acampa Kids). Während des Zeitfensters sehen sie alle Kinder.",
   },
-  "Os avisos saem por SMS e e-mail pelo IPAlpha; os textos são cuidados no portal de desenvolvedores do IPAlpha. Ligue-os aqui ou um a um em Notificações.": {
-    en: "Notices go out by SMS and email through IPAlpha; their texts are kept in the IPAlpha developers portal. Turn them on here or one by one in Notifications.",
-    es: "Los avisos salen por SMS y correo a través de IPAlpha; sus textos se cuidan en el portal de desarrolladores de IPAlpha. Actívalos aquí o uno a uno en Notificaciones.",
-    fr: "Les avis partent par SMS et e-mail via IPAlpha ; leurs textes sont gérés dans le portail développeurs d'IPAlpha. Activez-les ici ou un par un dans Notifications.",
-    de: "Hinweise gehen per SMS und E-Mail über IPAlpha raus; ihre Texte werden im IPAlpha-Entwicklerportal gepflegt. Schalte sie hier oder einzeln unter Benachrichtigungen ein.",
+  "Os avisos saem por SMS e e-mail pelo Ipalpha; os textos são cuidados no portal de desenvolvedores do Ipalpha. Ligue-os aqui ou um a um em Notificações.": {
+    en: "Notices go out by SMS and email through Ipalpha; their texts are kept in the Ipalpha developers portal. Turn them on here or one by one in Notifications.",
+    es: "Los avisos salen por SMS y correo a través de Ipalpha; sus textos se cuidan en el portal de desarrolladores de Ipalpha. Actívalos aquí o uno a uno en Notificaciones.",
+    fr: "Les avis partent par SMS et e-mail via Ipalpha ; leurs textes sont gérés dans le portail développeurs d'Ipalpha. Activez-les ici ou un par un dans Notifications.",
+    de: "Hinweise gehen per SMS und E-Mail über Ipalpha raus; ihre Texte werden im Ipalpha-Entwicklerportal gepflegt. Schalte sie hier oder einzeln unter Benachrichtigungen ein.",
   },
-  "As janelas de acesso e de check-in e os avisos. Quem serve em cada papel (organização, saúde, check-in…) é definido no IPAlpha. Cada card salva por si — nada precisa ser preenchido de uma vez.": {
-    en: "The access and check-in windows and the notices. Who serves in each role (organization, health, check-in…) is set in IPAlpha. Each card saves on its own — nothing has to be filled in at once.",
-    es: "Las ventanas de acceso y de check-in y los avisos. Quién sirve en cada papel (organización, salud, check-in…) se define en IPAlpha. Cada tarjeta se guarda sola — nada tiene que llenarse de una vez.",
-    fr: "Les fenêtres d'accès et d'accueil et les avis. Qui sert dans chaque rôle (organisation, santé, accueil…) se définit dans IPAlpha. Chaque carte s'enregistre seule — rien ne doit être rempli d'un coup.",
-    de: "Die Zugangs- und Check-in-Zeitfenster und die Hinweise. Wer in welcher Rolle dient (Organisation, Gesundheit, Check-in…), wird in IPAlpha festgelegt. Jede Karte speichert für sich — nichts muss auf einmal ausgefüllt werden.",
+  "As janelas de acesso e de check-in e os avisos. Quem serve em cada papel (organização, saúde, check-in…) é definido no Ipalpha. Cada card salva por si — nada precisa ser preenchido de uma vez.": {
+    en: "The access and check-in windows and the notices. Who serves in each role (organization, health, check-in…) is set in Ipalpha. Each card saves on its own — nothing has to be filled in at once.",
+    es: "Las ventanas de acceso y de check-in y los avisos. Quién sirve en cada papel (organización, salud, check-in…) se define en Ipalpha. Cada tarjeta se guarda sola — nada tiene que llenarse de una vez.",
+    fr: "Les fenêtres d'accès et d'accueil et les avis. Qui sert dans chaque rôle (organisation, santé, accueil…) se définit dans Ipalpha. Chaque carte s'enregistre seule — rien ne doit être rempli d'un coup.",
+    de: "Die Zugangs- und Check-in-Zeitfenster und die Hinweise. Wer in welcher Rolle dient (Organisation, Gesundheit, Check-in…), wird in Ipalpha festgelegt. Jede Karte speichert für sich — nichts muss auf einmal ausgefüllt werden.",
   },
 
   // ── strings that had no translation yet ──
@@ -100,11 +100,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
   "Não foi possível ver o contato agora.": { en: "Could not show the contact right now.", es: "No se pudo ver el contacto ahora.", fr: "Impossible d'afficher le contact pour le moment.", de: "Der Kontakt kann gerade nicht angezeigt werden." },
   "Sem celular cadastrado.": { en: "No phone on record.", es: "Sin celular registrado.", fr: "Aucun portable enregistré.", de: "Keine Handynummer hinterlegt." },
   "a pessoa": { en: "the person", es: "la persona", fr: "la personne", de: "die Person" },
-  "Mandamos um código por SMS para o seu celular cadastrado no IPAlpha.": { en: "We sent a code by SMS to your phone registered in IPAlpha.", es: "Enviamos un código por SMS a tu celular registrado en IPAlpha.", fr: "Nous avons envoyé un code par SMS à votre portable enregistré dans IPAlpha.", de: "Wir haben dir einen Code per SMS an deine in IPAlpha hinterlegte Nummer geschickt." },
-  "O IPAlpha está em manutenção agora. O acampamento continua funcionando com o que já está no aparelho.": {
-    en: "IPAlpha is under maintenance right now. The camp keeps working with what is already on the device.",
-    es: "IPAlpha está en mantenimiento ahora. El campamento sigue funcionando con lo que ya está en el dispositivo.",
-    fr: "IPAlpha est en maintenance pour le moment. Le camp continue de fonctionner avec ce qui est déjà sur l'appareil.",
-    de: "IPAlpha wird gerade gewartet. Das Camp läuft mit dem weiter, was schon auf dem Gerät ist.",
+  "Mandamos um código por SMS para o seu celular cadastrado no Ipalpha.": { en: "We sent a code by SMS to your phone registered in Ipalpha.", es: "Enviamos un código por SMS a tu celular registrado en Ipalpha.", fr: "Nous avons envoyé un code par SMS à votre portable enregistré dans Ipalpha.", de: "Wir haben dir einen Code per SMS an deine in Ipalpha hinterlegte Nummer geschickt." },
+  "O Ipalpha está em manutenção agora. O acampamento continua funcionando com o que já está no aparelho.": {
+    en: "Ipalpha is under maintenance right now. The camp keeps working with what is already on the device.",
+    es: "Ipalpha está en mantenimiento ahora. El campamento sigue funcionando con lo que ya está en el dispositivo.",
+    fr: "Ipalpha est en maintenance pour le moment. Le camp continue de fonctionner avec ce qui est déjà sur l'appareil.",
+    de: "Ipalpha wird gerade gewartet. Das Camp läuft mit dem weiter, was schon auf dem Gerät ist.",
   },
 };

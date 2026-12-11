@@ -8,17 +8,17 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
   "Tirar {name} da equipe?": { en: "Take {name} off the team?", es: "¿Quitar a {name} del equipo?", fr: "Retirer {name} de l'équipe ?", de: "{name} aus dem Team nehmen?" },
   "Tirar {name} da equipe": { en: "Take {name} off the team", es: "Quitar a {name} del equipo", fr: "Retirer {name} de l'équipe", de: "{name} aus dem Team nehmen" },
   "Tirar da equipe": { en: "Take off the team", es: "Quitar del equipo", fr: "Retirer de l'équipe", de: "Aus dem Team nehmen" },
-  "A pessoa sai da equipe deste acampamento. O cadastro dela no IPAlpha continua.": {
-    en: "The person leaves this camp's team. Their IPAlpha profile stays.",
-    es: "La persona sale del equipo de este campamento. Su registro en IPAlpha se mantiene.",
-    fr: "La personne quitte l'équipe de ce camp. Sa fiche IPAlpha reste.",
-    de: "Die Person verlässt das Team dieses Camps. Ihr IPAlpha-Profil bleibt bestehen.",
+  "A pessoa sai da equipe deste acampamento. O cadastro dela no Ipalpha continua.": {
+    en: "The person leaves this camp's team. Their Ipalpha profile stays.",
+    es: "La persona sale del equipo de este campamento. Su registro en Ipalpha se mantiene.",
+    fr: "La personne quitte l'équipe de ce camp. Sa fiche Ipalpha reste.",
+    de: "Die Person verlässt das Team dieses Camps. Ihr Ipalpha-Profil bleibt bestehen.",
   },
-  "Este celular já era de alguém no IPAlpha: essa pessoa entrou na equipe.": {
-    en: "This phone already belonged to someone in IPAlpha: that person joined the team.",
-    es: "Este celular ya era de alguien en IPAlpha: esa persona entró al equipo.",
-    fr: "Ce portable appartenait déjà à quelqu'un dans IPAlpha : cette personne a rejoint l'équipe.",
-    de: "Diese Handynummer gehörte schon jemandem in IPAlpha: Diese Person ist dem Team beigetreten.",
+  "Este celular já era de alguém no Ipalpha: essa pessoa entrou na equipe.": {
+    en: "This phone already belonged to someone in Ipalpha: that person joined the team.",
+    es: "Este celular ya era de alguien en Ipalpha: esa persona entró al equipo.",
+    fr: "Ce portable appartenait déjà à quelqu'un dans Ipalpha : cette personne a rejoint l'équipe.",
+    de: "Diese Handynummer gehörte schon jemandem in Ipalpha: Diese Person ist dem Team beigetreten.",
   },
   "Preparando {done}/{total}…": { en: "Preparing {done}/{total}…", es: "Preparando {done}/{total}…", fr: "Préparation {done}/{total}…", de: "Wird vorbereitet {done}/{total}…" },
 
@@ -34,12 +34,12 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
 
   // ── add / edit form ──
   "Como incluir a pessoa": { en: "How to add the person", es: "Cómo incluir a la persona", fr: "Comment ajouter la personne", de: "Wie die Person hinzugefügt wird" },
-  "Já está no IPAlpha": { en: "Already in IPAlpha", es: "Ya está en IPAlpha", fr: "Déjà dans IPAlpha", de: "Schon in IPAlpha" },
-  "Busque quem já faz parte da equipe do acampamento no IPAlpha.": {
-    en: "Find someone who is already on the camp team in IPAlpha.",
-    es: "Busca a quien ya forma parte del equipo del campamento en IPAlpha.",
-    fr: "Cherchez quelqu'un qui fait déjà partie de l'équipe du camp dans IPAlpha.",
-    de: "Suche jemanden, der schon zum Camp-Team in IPAlpha gehört.",
+  "Já está no Ipalpha": { en: "Already in Ipalpha", es: "Ya está en Ipalpha", fr: "Déjà dans Ipalpha", de: "Schon in Ipalpha" },
+  "Busque quem já faz parte da equipe do acampamento no Ipalpha.": {
+    en: "Find someone who is already on the camp team in Ipalpha.",
+    es: "Busca a quien ya forma parte del equipo del campamento en Ipalpha.",
+    fr: "Cherchez quelqu'un qui fait déjà partie de l'équipe du camp dans Ipalpha.",
+    de: "Suche jemanden, der schon zum Camp-Team in Ipalpha gehört.",
   },
   "Cadastrar pessoa nova": { en: "Register a new person", es: "Registrar persona nueva", fr: "Inscrire une nouvelle personne", de: "Neue Person anlegen" },
   "Nome e celular — é por ele que a pessoa entra no app.": {
@@ -49,19 +49,19 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     de: "Name und Handynummer — damit meldet sich die Person in der App an.",
   },
   "🔎 Quem vai servir": { en: "🔎 Who will serve", es: "🔎 Quién va a servir", fr: "🔎 Qui va servir", de: "🔎 Wer mitdient" },
-  "Buscar pessoa no IPAlpha": { en: "Search a person in IPAlpha", es: "Buscar persona en IPAlpha", fr: "Rechercher une personne dans IPAlpha", de: "Person in IPAlpha suchen" },
+  "Buscar pessoa no Ipalpha": { en: "Search a person in Ipalpha", es: "Buscar persona en Ipalpha", fr: "Rechercher une personne dans Ipalpha", de: "Person in Ipalpha suchen" },
   "Digite pelo menos 2 letras do nome.": { en: "Type at least 2 letters of the name.", es: "Escribe al menos 2 letras del nombre.", fr: "Tapez au moins 2 lettres du nom.", de: "Gib mindestens 2 Buchstaben des Namens ein." },
   "Buscando…": { en: "Searching…", es: "Buscando…", fr: "Recherche…", de: "Suche läuft…" },
   "Não foi possível buscar agora.": { en: "Couldn't search right now.", es: "No fue posible buscar ahora.", fr: "Recherche impossible pour le moment.", de: "Die Suche ist gerade nicht möglich." },
-  "Ninguém encontrado. Se a pessoa ainda não está no IPAlpha, use “Cadastrar pessoa nova”.": {
-    en: "Nobody found. If the person isn't in IPAlpha yet, use “Register a new person”.",
-    es: "No se encontró a nadie. Si la persona aún no está en IPAlpha, usa “Registrar persona nueva”.",
-    fr: "Aucune personne trouvée. Si elle n'est pas encore dans IPAlpha, utilisez « Inscrire une nouvelle personne ».",
-    de: "Niemand gefunden. Wenn die Person noch nicht in IPAlpha ist, nutze „Neue Person anlegen“.",
+  "Ninguém encontrado. Se a pessoa ainda não está no Ipalpha, use “Cadastrar pessoa nova”.": {
+    en: "Nobody found. If the person isn't in Ipalpha yet, use “Register a new person”.",
+    es: "No se encontró a nadie. Si la persona aún no está en Ipalpha, usa “Registrar persona nueva”.",
+    fr: "Aucune personne trouvée. Si elle n'est pas encore dans Ipalpha, utilisez « Inscrire une nouvelle personne ».",
+    de: "Niemand gefunden. Wenn die Person noch nicht in Ipalpha ist, nutze „Neue Person anlegen“.",
   },
   "Pessoas encontradas": { en: "People found", es: "Personas encontradas", fr: "Personnes trouvées", de: "Gefundene Personen" },
   "já está na equipe": { en: "already on the team", es: "ya está en el equipo", fr: "déjà dans l'équipe", de: "schon im Team" },
-  "👤 Pessoa nova no IPAlpha": { en: "👤 New person in IPAlpha", es: "👤 Persona nueva en IPAlpha", fr: "👤 Nouvelle personne dans IPAlpha", de: "👤 Neue Person in IPAlpha" },
+  "👤 Pessoa nova no Ipalpha": { en: "👤 New person in Ipalpha", es: "👤 Persona nueva en Ipalpha", fr: "👤 Nouvelle personne dans Ipalpha", de: "👤 Neue Person in Ipalpha" },
   "Sexo (opcional)": { en: "Sex (optional)", es: "Sexo (opcional)", fr: "Sexe (facultatif)", de: "Geschlecht (optional)" },
   "Igreja onde congrega (opcional)": { en: "Home church (optional)", es: "Iglesia donde se congrega (opcional)", fr: "Église fréquentée (facultatif)", de: "Heimatgemeinde (optional)" },
   "ex.: IP Alphaville": { en: "e.g. IP Alphaville", es: "ej.: IP Alphaville", fr: "ex. : IP Alphaville", de: "z. B. IP Alphaville" },
@@ -78,11 +78,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
   },
   "📝 Observações do acampamento": { en: "📝 Camp notes", es: "📝 Observaciones del campamento", fr: "📝 Notes du camp", de: "📝 Camp-Notizen" },
   "ex.: chega no sábado à tarde": { en: "e.g. arrives Saturday afternoon", es: "ej.: llega el sábado por la tarde", fr: "ex. : arrive samedi après-midi", de: "z. B. kommt Samstagnachmittag" },
-  "Contato e saúde ficam no cadastro da pessoa no IPAlpha — quem cuida da equipe vê na página dela.": {
-    en: "Contact and health stay in the person's IPAlpha profile — those who care for the team see them on the person's page.",
-    es: "El contacto y la salud quedan en el registro de la persona en IPAlpha; quien cuida del equipo lo ve en su página.",
-    fr: "Le contact et la santé restent dans la fiche IPAlpha de la personne — ceux qui prennent soin de l'équipe les voient sur sa page.",
-    de: "Kontakt und Gesundheit bleiben im IPAlpha-Profil der Person — wer sich um das Team kümmert, sieht sie auf ihrer Seite.",
+  "Contato e saúde ficam no cadastro da pessoa no Ipalpha — quem cuida da equipe vê na página dela.": {
+    en: "Contact and health stay in the person's Ipalpha profile — those who care for the team see them on the person's page.",
+    es: "El contacto y la salud quedan en el registro de la persona en Ipalpha; quien cuida del equipo lo ve en su página.",
+    fr: "Le contact et la santé restent dans la fiche Ipalpha de la personne — ceux qui prennent soin de l'équipe les voient sur sa page.",
+    de: "Kontakt und Gesundheit bleiben im Ipalpha-Profil der Person — wer sich um das Team kümmert, sieht sie auf ihrer Seite.",
   },
 
   // ── picker ──
@@ -96,11 +96,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "pour le sujet. Les parents voient le nom et peuvent demander le portable de chaque personne.",
     de: "für das Thema. Eltern sehen den Namen jeder Person und können die Handynummer abrufen.",
   },
-  "O celular vem do cadastro da pessoa no IPAlpha. Quem entra nesta lista passa a ter acesso ao app fora da janela da equipe (como a organização).": {
-    en: "The mobile comes from the person's IPAlpha profile. Whoever is on this list can use the app outside the team window (like the organization).",
-    es: "El celular viene del registro de la persona en IPAlpha. Quien entra en esta lista tiene acceso a la app fuera de la ventana del equipo (como la organización).",
-    fr: "Le portable vient de la fiche IPAlpha de la personne. Qui figure sur cette liste a accès à l'app hors de la fenêtre de l'équipe (comme l'organisation).",
-    de: "Die Handynummer kommt aus dem IPAlpha-Profil der Person. Wer auf dieser Liste steht, kann die App auch außerhalb des Team-Zeitfensters nutzen (wie die Organisation).",
+  "O celular vem do cadastro da pessoa no Ipalpha. Quem entra nesta lista passa a ter acesso ao app fora da janela da equipe (como a organização).": {
+    en: "The mobile comes from the person's Ipalpha profile. Whoever is on this list can use the app outside the team window (like the organization).",
+    es: "El celular viene del registro de la persona en Ipalpha. Quien entra en esta lista tiene acceso a la app fuera de la ventana del equipo (como la organización).",
+    fr: "Le portable vient de la fiche Ipalpha de la personne. Qui figure sur cette liste a accès à l'app hors de la fenêtre de l'équipe (comme l'organisation).",
+    de: "Die Handynummer kommt aus dem Ipalpha-Profil der Person. Wer auf dieser Liste steht, kann die App auch außerhalb des Team-Zeitfensters nutzen (wie die Organisation).",
   },
   "Não está mais na equipe": { en: "No longer on the team", es: "Ya no está en el equipo", fr: "Ne fait plus partie de l'équipe", de: "Nicht mehr im Team" },
   "Ninguém na porta de nenhum veículo. Só a coordenação faz a chamada no ônibus.": {
@@ -112,16 +112,16 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
 
   // ── room distribution: ages not served yet ──
   "Por sexo": { en: "By sex", es: "Por sexo", fr: "Par sexe", de: "Nach Geschlecht" },
-  "As idades virão do IPAlpha quando estiverem disponíveis.": {
-    en: "Ages will come from IPAlpha when available.",
-    es: "Las edades vendrán de IPAlpha cuando estén disponibles.",
-    fr: "Les âges viendront d'IPAlpha quand ils seront disponibles.",
-    de: "Das Alter kommt aus IPAlpha, sobald es verfügbar ist.",
+  "As idades virão do Ipalpha quando estiverem disponíveis.": {
+    en: "Ages will come from Ipalpha when available.",
+    es: "Las edades vendrán de Ipalpha cuando estén disponibles.",
+    fr: "Les âges viendront d'Ipalpha quand ils seront disponibles.",
+    de: "Das Alter kommt aus Ipalpha, sobald es verfügbar ist.",
   },
-  "As idades ainda não vêm do IPAlpha: por enquanto a distribuição usa o sexo e as preferências de quarto. Quando estiverem disponíveis, dá para separar por idade aqui.": {
-    en: "Ages don't come from IPAlpha yet: for now the distribution uses sex and room preferences. Once they're available, you can split by age here.",
-    es: "Las edades aún no vienen de IPAlpha: por ahora la distribución usa el sexo y las preferencias de habitación. Cuando estén disponibles, podrás separar por edad aquí.",
-    fr: "Les âges ne viennent pas encore d'IPAlpha : pour l'instant la répartition utilise le sexe et les préférences de chambre. Quand ils seront disponibles, vous pourrez séparer par âge ici.",
-    de: "Das Alter kommt noch nicht aus IPAlpha: Vorerst nutzt die Verteilung Geschlecht und Zimmerwünsche. Sobald es verfügbar ist, kannst du hier nach Alter trennen.",
+  "As idades ainda não vêm do Ipalpha: por enquanto a distribuição usa o sexo e as preferências de quarto. Quando estiverem disponíveis, dá para separar por idade aqui.": {
+    en: "Ages don't come from Ipalpha yet: for now the distribution uses sex and room preferences. Once they're available, you can split by age here.",
+    es: "Las edades aún no vienen de Ipalpha: por ahora la distribución usa el sexo y las preferencias de habitación. Cuando estén disponibles, podrás separar por edad aquí.",
+    fr: "Les âges ne viennent pas encore d'Ipalpha : pour l'instant la répartition utilise le sexe et les préférences de chambre. Quand ils seront disponibles, vous pourrez séparer par âge ici.",
+    de: "Das Alter kommt noch nicht aus Ipalpha: Vorerst nutzt die Verteilung Geschlecht und Zimmerwünsche. Sobald es verfügbar ist, kannst du hier nach Alter trennen.",
   },
 };

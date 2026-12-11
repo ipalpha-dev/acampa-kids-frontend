@@ -305,21 +305,21 @@ export default function CamperForm({ token, camper, categories, busy, onSubmit, 
             setError(null);
           }}
           options={[
-            { key: "existing", icon: ICONS.chooseExisting, title: tx("Já está no IPAlpha"), subtitle: tx("A criança já tem cadastro na igreja") },
-            { key: "new", icon: ICONS.createNew, title: tx("Cadastrar criança nova"), subtitle: tx("Cadastramos a criança e o responsável no IPAlpha") },
+            { key: "existing", icon: ICONS.chooseExisting, title: tx("Já está no Ipalpha"), subtitle: tx("A criança já tem cadastro na igreja") },
+            { key: "new", icon: ICONS.createNew, title: tx("Cadastrar criança nova"), subtitle: tx("Cadastramos a criança e o responsável no Ipalpha") },
           ]}
         />
       )}
 
-      {editing && <p className="cat-hint">{tx("Aqui ficam só os dados do acampamento. Nome e família vêm do IPAlpha; a saúde é editada na página da criança.")}</p>}
+      {editing && <p className="cat-hint">{tx("Aqui ficam só os dados do acampamento. Nome e família vêm do Ipalpha; a saúde é editada na página da criança.")}</p>}
 
       {path === "existing" && (
         <section className={`form-box form-box--plain ${styles.pathPanel}`} aria-labelledby="find-title">
           <h3 id="find-title" className="form-box__title">{tx("🔎 Encontrar a criança")}</h3>
-          <SearchField placeholder={tx("Nome da criança")} value={query} onChange={setQuery} aria-label={tx("Buscar no IPAlpha")} autoFocus />
+          <SearchField placeholder={tx("Nome da criança")} value={query} onChange={setQuery} aria-label={tx("Buscar no Ipalpha")} autoFocus />
           {searching && <p className="cat-hint">{tx("Buscando…")}</p>}
           {searchError && <p className="message message--error">{searchError}</p>}
-          {!searching && found && found.length === 0 && <p className="opt-empty">{tx("Ninguém com esse nome entre as crianças do IPAlpha. Que tal cadastrar como criança nova?")}</p>}
+          {!searching && found && found.length === 0 && <p className="opt-empty">{tx("Ninguém com esse nome entre as crianças do Ipalpha. Que tal cadastrar como criança nova?")}</p>}
           {found && found.length > 0 && (
             <ul className={styles.searchResults} role="listbox" aria-label={tx("Crianças encontradas")}>
               {found.map((p) => {
@@ -373,7 +373,7 @@ export default function CamperForm({ token, camper, categories, busy, onSubmit, 
             <div className="opt-field__head">
               <Toggle checked={withHealth} onChange={setWithHealth} disabled={busy} label={tx("🩺 Informar a saúde agora")} />
             </div>
-            <p className="cat-hint">{tx("Fica no IPAlpha e só a coordenação e a equipe de cuidado veem.")}</p>
+            <p className="cat-hint">{tx("Fica no Ipalpha e só a coordenação e a equipe de cuidado veem.")}</p>
           </div>
           {withHealth && (
             <div className={styles.pathPanel}>

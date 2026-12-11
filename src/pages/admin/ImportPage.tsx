@@ -106,7 +106,7 @@ const STEP_LABEL: Record<string, string> = {
   matching: "Procurando quem já tem cadastro",
   categories: "Ligando os valores às opções do Acampa",
   observations: "Organizando as observações",
-  apply: "Gravando no IPAlpha",
+  apply: "Gravando no Ipalpha",
 };
 
 const RESULT_LABEL: Record<ResultStatus, string> = {
@@ -164,7 +164,7 @@ export function reasonLabel(tx: Tx, reason: string): string {
     const pt = REASON_LABEL[part];
     if (pt) return tx(pt);
   }
-  if (parts.some((p) => p.startsWith(MEMBERSHIP_PREFIX))) return tx("O IPAlpha não aceitou a inscrição desta pessoa no acampamento.");
+  if (parts.some((p) => p.startsWith(MEMBERSHIP_PREFIX))) return tx("O Ipalpha não aceitou a inscrição desta pessoa no acampamento.");
   return tx("Não deu certo desta vez.");
 }
 
@@ -174,15 +174,15 @@ const RESUMABLE_FAILURES = new Set(["projectsUnavailable", "interrupted", "inter
 
 /** Why a run stopped (persons-api `failureReason`) and whether applying again continues it. */
 export function failureOf(tx: Tx, reason: string | null): { text: string; resumable: boolean } {
-  if (!reason || reason === "analysisFailed") return { text: tx("O IPAlpha não conseguiu ler esta planilha. Confira o arquivo e envie de novo."), resumable: false };
-  if (RESUMABLE_FAILURES.has(reason)) return { text: tx("O IPAlpha parou no meio da gravação. O que já foi gravado continua salvo — grave de novo para continuar de onde parou."), resumable: true };
+  if (!reason || reason === "analysisFailed") return { text: tx("O Ipalpha não conseguiu ler esta planilha. Confira o arquivo e envie de novo."), resumable: false };
+  if (RESUMABLE_FAILURES.has(reason)) return { text: tx("O Ipalpha parou no meio da gravação. O que já foi gravado continua salvo — grave de novo para continuar de onde parou."), resumable: true };
   if (reason.startsWith(MEMBERSHIP_PREFIX)) {
     const why = reason.slice(MEMBERSHIP_PREFIX.length);
-    if (why === "outsideWindow") return { text: tx("O período de inscrições desta edição está fechado no IPAlpha, então a gravação parou. O que já foi gravado continua salvo — quando o período abrir, grave de novo para continuar."), resumable: true };
-    if (IMPORTER_REFUSALS.has(why)) return { text: tx("Seu perfil no IPAlpha não pode mais inscrever pessoas nesta edição, então a gravação parou. O que já foi gravado continua salvo — confira seu acesso com a coordenação e grave de novo."), resumable: true };
-    return { text: tx("O IPAlpha não aceitou mais inscrições nesta edição do acampamento. O que já foi gravado continua salvo. Fale com quem cuida do IPAlpha."), resumable: false };
+    if (why === "outsideWindow") return { text: tx("O período de inscrições desta edição está fechado no Ipalpha, então a gravação parou. O que já foi gravado continua salvo — quando o período abrir, grave de novo para continuar."), resumable: true };
+    if (IMPORTER_REFUSALS.has(why)) return { text: tx("Seu perfil no Ipalpha não pode mais inscrever pessoas nesta edição, então a gravação parou. O que já foi gravado continua salvo — confira seu acesso com a coordenação e grave de novo."), resumable: true };
+    return { text: tx("O Ipalpha não aceitou mais inscrições nesta edição do acampamento. O que já foi gravado continua salvo. Fale com quem cuida do Ipalpha."), resumable: false };
   }
-  return { text: tx("O IPAlpha não conseguiu terminar esta importação. O que já foi gravado continua salvo. Fale com quem cuida do IPAlpha."), resumable: false };
+  return { text: tx("O Ipalpha não conseguiu terminar esta importação. O que já foi gravado continua salvo. Fale com quem cuida do Ipalpha."), resumable: false };
 }
 
 /** A friendly sentence for every refusal the import routes answer. */
@@ -202,19 +202,19 @@ export function importErrorMessage(tx: Tx, err: unknown, te: (err: unknown, fall
     case "COORDINATION_REQUIRED":
       return tx("A importação é feita pela coordenação.");
     case "EDITION_UNKNOWN":
-      return tx("Este acampamento ainda não está ligado a uma edição no IPAlpha. Fale com quem cuida do IPAlpha.");
+      return tx("Este acampamento ainda não está ligado a uma edição no Ipalpha. Fale com quem cuida do Ipalpha.");
     case "DECISIONS_INVALID":
       return tx("Essa escolha não pôde ser guardada. Confira e tente de novo.");
     case "DECISIONS_PENDING":
       return tx("Ainda há perguntas para responder antes de gravar.");
     case "IPALPHA_UNAVAILABLE":
-      return tx("O IPAlpha está em manutenção agora. Tente de novo daqui a pouco.");
+      return tx("O Ipalpha está em manutenção agora. Tente de novo daqui a pouco.");
     case "CORE_REJECTED":
-      if (err.reason === "importBusy") return tx("O IPAlpha ainda está trabalhando nesta planilha. Espere um instante.");
-      return tx("O IPAlpha não aceitou esta etapa da importação agora.");
+      if (err.reason === "importBusy") return tx("O Ipalpha ainda está trabalhando nesta planilha. Espere um instante.");
+      return tx("O Ipalpha não aceitou esta etapa da importação agora.");
     case "CORE_FORBIDDEN":
       if (err.reason === "notImportOwner") return tx("Só quem começou esta importação pode continuá-la.");
-      return tx("O IPAlpha não permitiu esta importação para o seu perfil.");
+      return tx("O Ipalpha não permitiu esta importação para o seu perfil.");
     default:
       // any other refusal: by code / translated message (i18n/errors.ts)
       return te(err);
@@ -415,7 +415,7 @@ export default function ImportPage({ token, subject: initialSubject, onDone }: I
     const ok = await confirm({
       emoji: "🧹",
       title: tx("Cancelar esta importação?"),
-      message: tx("As linhas da planilha são apagadas do IPAlpha. O que já foi gravado continua salvo."),
+      message: tx("As linhas da planilha são apagadas do Ipalpha. O que já foi gravado continua salvo."),
       confirmLabel: tx("Cancelar importação"),
       cancelLabel: tx("Continuar importando"),
       danger: true,
@@ -526,7 +526,7 @@ export default function ImportPage({ token, subject: initialSubject, onDone }: I
             )}
             {subject === "camper" && <ImportConsentChecks token={token} value={consents} onChange={setConsents} disabled={busy === "upload"} reloadKey={consentReload} />}
             {subject === "camper" && <p className="cat-hint">{tx("Se a criança tiver um 2º responsável, traga o nome e o celular dele em colunas próprias: ele é ligado à criança nesta importação.")}</p>}
-            <p className="cat-hint">{tx("O IPAlpha lê a planilha, encontra quem já tem cadastro e prepara tudo. Nada é gravado antes de você conferir.")}</p>
+            <p className="cat-hint">{tx("O Ipalpha lê a planilha, encontra quem já tem cadastro e prepara tudo. Nada é gravado antes de você conferir.")}</p>
             <div className="cat-form__actions">
               <button type="button" className="button button--secondary" onClick={leave}>
                 {tx("Voltar")}
@@ -540,7 +540,7 @@ export default function ImportPage({ token, subject: initialSubject, onDone }: I
 
         {view && stage === "analysing" && (
           <section className="cat-form" aria-live="polite">
-            <h2 className="cat-form__title">{tx("O IPAlpha está lendo a planilha…")}</h2>
+            <h2 className="cat-form__title">{tx("O Ipalpha está lendo a planilha…")}</h2>
             {view.file && <p className="cat-hint">{view.file.name}</p>}
             <Steps steps={view.steps} />
             <div className="cat-form__actions">
@@ -555,7 +555,7 @@ export default function ImportPage({ token, subject: initialSubject, onDone }: I
 
         {view && (stage === "applying" || stage === "done") && (
           <section className="cat-form" aria-live="polite">
-            <h2 className="cat-form__title">{stage === "applying" ? tx("Gravando no IPAlpha…") : tx("Importação concluída 🎉")}</h2>
+            <h2 className="cat-form__title">{stage === "applying" ? tx("Gravando no Ipalpha…") : tx("Importação concluída 🎉")}</h2>
             {stage === "applying" && <Steps steps={view.steps} />}
             <Summary view={view} />
             <Reveal open={conflicts > 0}>
@@ -580,7 +580,7 @@ export default function ImportPage({ token, subject: initialSubject, onDone }: I
           <section className="cat-form">
             <h2 className="cat-form__title">{stage === "failed" ? tx("Não foi possível terminar esta importação") : tx("Importação cancelada")}</h2>
             <p className="cat-hint">
-              {stage === "cancelled" ? tx("As linhas da planilha foram apagadas do IPAlpha. O que já tinha sido gravado continua salvo.") : failure?.text}
+              {stage === "cancelled" ? tx("As linhas da planilha foram apagadas do Ipalpha. O que já tinha sido gravado continua salvo.") : failure?.text}
             </p>
             {view.counts.batches > 0 && <Summary view={view} />}
             <div className="cat-form__actions">
@@ -738,7 +738,7 @@ function ReviewStage({ view, saving, busy, onDecide, onApply, onCancel }: Review
       </p>
 
       {columnReviews.length > 0 && (
-        <Section title={tx("Colunas que o IPAlpha não encontrou")} badge={<Badge open={openCount(columnReviews)} />} defaultOpen>
+        <Section title={tx("Colunas que o Ipalpha não encontrou")} badge={<Badge open={openCount(columnReviews)} />} defaultOpen>
           <ul className={styles.pairs}>
             {columnReviews.map((r) => (
               <li key={r.id} className={styles.pair}>
@@ -857,11 +857,11 @@ function ReviewStage({ view, saving, busy, onDecide, onApply, onCancel }: Review
       )}
 
       {observations.map((r) => (
-        <Section key={r.id} title={tx("Observações que o IPAlpha não conseguiu organizar")} badge={<Badge open={openCount([r])} />} defaultOpen>
+        <Section key={r.id} title={tx("Observações que o Ipalpha não conseguiu organizar")} badge={<Badge open={openCount([r])} />} defaultOpen>
           <ReviewChoices
             review={r}
             head={tx("{n} linha(s) têm observações que não couberam em nenhum campo. Onde guardamos?", { n: r.context.rows ?? r.rowRefs.length })}
-            labels={Object.fromEntries(r.options.map((o) => [o, o === "healthNotes" ? tx("Nas anotações de saúde (IPAlpha)") : o === "drop" ? tx("Não guardar") : tx("Em {field}", { field: fieldLabel(tx, o, view.appFields) })]))}
+            labels={Object.fromEntries(r.options.map((o) => [o, o === "healthNotes" ? tx("Nas anotações de saúde (Ipalpha)") : o === "drop" ? tx("Não guardar") : tx("Em {field}", { field: fieldLabel(tx, o, view.appFields) })]))}
             onChoose={(choice) => decideOne(r.id, choice)}
             asBlock
           />
@@ -878,7 +878,7 @@ function ReviewStage({ view, saving, busy, onDecide, onApply, onCancel }: Review
 
       {columns.length > 0 && (
         <Section title={tx("Colunas da planilha")} badge={<span className={styles.badgeNeutral}>{columns.length}</span>}>
-          <p className="cat-hint">{tx("Mudar uma coluna faz o IPAlpha reler a planilha; suas escolhas continuam guardadas.")}</p>
+          <p className="cat-hint">{tx("Mudar uma coluna faz o Ipalpha reler a planilha; suas escolhas continuam guardadas.")}</p>
           <ul className={styles.pairs}>
             {columns.map((col) => (
               <li key={col} className={styles.pair}>
@@ -908,7 +908,7 @@ function ReviewStage({ view, saving, busy, onDecide, onApply, onCancel }: Review
           {busy === "cancel" ? tx("Cancelando…") : tx("Cancelar importação")}
         </button>
         <button type="button" className="button button--primary" disabled={pending > 0 || !!busy || saving} onClick={onApply}>
-          {busy === "apply" ? tx("Gravando…") : tx("Gravar no IPAlpha")}
+          {busy === "apply" ? tx("Gravando…") : tx("Gravar no Ipalpha")}
         </button>
       </div>
     </section>

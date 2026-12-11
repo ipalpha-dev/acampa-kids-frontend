@@ -112,7 +112,7 @@ export default function PreviousYearStep({ token, camp, camps }: PreviousYearSte
         <img className="admin-title__icon" src={ICONS.previousYear} alt="" aria-hidden="true" /> {tx("Outros anos")}
       </h2>
       <p className="admin-intro">
-        {tx("Traga o que já existe de outro acampamento: categorias, times, quartos, ônibus, equipe, acampantes, programação, documentos e configurações. Cada bloco vira registro NOVO deste ano (as pessoas são as mesmas do IPAlpha) — nada aqui altera o ano de origem.")}
+        {tx("Traga o que já existe de outro acampamento: categorias, times, quartos, ônibus, equipe, acampantes, programação, documentos e configurações. Cada bloco vira registro NOVO deste ano (as pessoas são as mesmas do Ipalpha) — nada aqui altera o ano de origem.")}
       </p>
 
       <h3 className="cat-form__title">{tx("De onde importar")}</h3>

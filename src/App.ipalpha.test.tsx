@@ -33,7 +33,7 @@ function renderApp() {
   );
 }
 
-describe("login screen — IPAlpha", () => {
+describe("login screen — Ipalpha", () => {
   beforeEach(() => {
     // the copy below is the pt-BR source; jsdom reports en-US by default
     vi.spyOn(navigator, "languages", "get").mockReturnValue(["pt-BR"]);
@@ -42,18 +42,18 @@ describe("login screen — IPAlpha", () => {
     vi.unstubAllGlobals();
   });
 
-  it("hides 'Entrar com IPAlpha' and the One Tap banner when the backend has the feature off", async () => {
+  it("hides 'Entrar com Ipalpha' and the One Tap banner when the backend has the feature off", async () => {
     const fetchMock = stubApi({ "/api/auth/ipalpha/config": CONFIG_OFF });
     const { container } = renderApp();
     await waitFor(() => expect(fetchMock).toHaveBeenCalledWith(expect.stringContaining("/api/auth/ipalpha/config"), expect.anything()));
-    expect(screen.queryByRole("button", { name: /Entrar com\s*IPAlpha/ })).toBeNull();
+    expect(screen.queryByRole("button", { name: /Entrar com\s*Ipalpha/ })).toBeNull();
     expect(container.ownerDocument.querySelector("iframe")).toBeNull();
   });
 
   it("shows the button and the One Tap frame when enabled", async () => {
     stubApi({ "/api/auth/ipalpha/config": CONFIG_ON });
     renderApp();
-    expect(await screen.findByRole("button", { name: /Entrar com\s*IPAlpha/ })).toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: /Entrar com\s*Ipalpha/ })).toBeInTheDocument();
     expect(document.querySelector(`iframe[src^="${AUTH}/one-tap"]`)).not.toBeNull();
   });
 
@@ -70,12 +70,12 @@ describe("login screen — IPAlpha", () => {
     expect(await screen.findByRole("heading", { name: "Qual é o seu celular?" })).toBeInTheDocument();
   });
 
-  it("shows the maintenance scene when the IPAlpha path answers IPALPHA_UNAVAILABLE", async () => {
+  it("shows the maintenance scene when the Ipalpha path answers IPALPHA_UNAVAILABLE", async () => {
     stubApi({ "/api/auth/ipalpha/config": CONFIG_ON, "/api/auth/ipalpha/start": UNAVAILABLE });
     const popup = { closed: false, close: vi.fn(), focus: vi.fn(), location: { href: "about:blank" } };
     const open = vi.spyOn(window, "open").mockReturnValue(popup as unknown as Window);
     renderApp();
-    fireEvent.click(await screen.findByRole("button", { name: /Entrar com\s*IPAlpha/ }));
+    fireEvent.click(await screen.findByRole("button", { name: /Entrar com\s*Ipalpha/ }));
     expect(open).toHaveBeenCalledWith("about:blank", "ipalpha-auth", expect.stringContaining("popup=yes,width=480,height=720"));
     expect(await screen.findByRole("heading", { name: "Estamos arrumando o acampamento!" })).toBeInTheDocument();
     expect(popup.close).toHaveBeenCalled();
@@ -83,7 +83,7 @@ describe("login screen — IPAlpha", () => {
   });
 
   const inlineCases: [string, Route, RegExp][] = [
-    ["IPALPHA_MISCONFIGURED", { status: 500, body: { error: { code: "IPALPHA_MISCONFIGURED", message: "x" } } }, /O login com IPAlpha não está disponível agora/],
+    ["IPALPHA_MISCONFIGURED", { status: 500, body: { error: { code: "IPALPHA_MISCONFIGURED", message: "x" } } }, /O login com Ipalpha não está disponível agora/],
     ["IPALPHA_RATE_LIMITED", { status: 429, body: { error: { code: "IPALPHA_RATE_LIMITED", message: "x", secondsLeft: 30 } } }, /Muitas tentativas em pouco tempo/],
   ];
   for (const [code, route, text] of inlineCases) {
@@ -92,7 +92,7 @@ describe("login screen — IPAlpha", () => {
       const popup = { closed: false, close: vi.fn(), focus: vi.fn(), location: { href: "about:blank" } };
       vi.spyOn(window, "open").mockReturnValue(popup as unknown as Window);
       renderApp();
-      fireEvent.click(await screen.findByRole("button", { name: /Entrar com\s*IPAlpha/ }));
+      fireEvent.click(await screen.findByRole("button", { name: /Entrar com\s*Ipalpha/ }));
       expect(await screen.findByText(text)).toBeInTheDocument();
       expect(popup.close).toHaveBeenCalled();
       expect(screen.queryByRole("heading", { name: "Estamos arrumando o acampamento!" })).toBeNull();
@@ -101,7 +101,7 @@ describe("login screen — IPAlpha", () => {
       expect(phone).not.toBeDisabled();
       fireEvent.change(phone, { target: { value: "11981234567" } });
       expect(screen.getByRole("button", { name: "Continuar" })).not.toBeDisabled();
-      expect(screen.getByRole("button", { name: /Entrar com\s*IPAlpha/ })).not.toBeDisabled();
+      expect(screen.getByRole("button", { name: /Entrar com\s*Ipalpha/ })).not.toBeDisabled();
     });
   }
 
@@ -109,7 +109,7 @@ describe("login screen — IPAlpha", () => {
     stubApi({ "/api/auth/ipalpha/config": CONFIG_ON });
     vi.spyOn(window, "open").mockReturnValue(null);
     renderApp();
-    fireEvent.click(await screen.findByRole("button", { name: /Entrar com\s*IPAlpha/ }));
-    expect(await screen.findByText(/bloqueou a janela do IPAlpha/)).toBeInTheDocument();
+    fireEvent.click(await screen.findByRole("button", { name: /Entrar com\s*Ipalpha/ }));
+    expect(await screen.findByText(/bloqueou a janela do Ipalpha/)).toBeInTheDocument();
   });
 });

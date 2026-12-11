@@ -156,7 +156,7 @@ export default function AttentionEditDialog({ token, open, camper: k, health, ge
       onClose();
     } catch (e) {
       // IPAlpha's own-kids rule refused this profile: nothing was saved, say so kindly
-      setError(isHealthForbidden(e) ? tx("O IPAlpha não deixou salvar as informações de saúde pelo seu perfil. Nada foi alterado — fale com a coordenação, que pode ajudar.") : te(e, "Algo deu errado."));
+      setError(isHealthForbidden(e) ? tx("O Ipalpha não deixou salvar as informações de saúde pelo seu perfil. Nada foi alterado — fale com a coordenação, que pode ajudar.") : te(e, "Algo deu errado."));
     } finally {
       setBusy(false);
     }
