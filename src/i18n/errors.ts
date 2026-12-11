@@ -112,7 +112,7 @@ const BY_CODE: Record<string, string> = {
   ALBUM_DATES_INVALID: "Escolha o primeiro e o último dia do acampamento.",
   EDITION_UNKNOWN: "A edição deste acampamento ainda não existe no Ipalpha.",
   PHOTO_INVALID: "Uma das fotos não pôde ser aberta. Nada deste lote foi enviado — tente sem ela.",
-  PHOTO_TOO_LARGE: "Uma das fotos é grande demais (máx. 25 MB por foto).",
+  PHOTO_TOO_LARGE: "Uma das fotos é grande demais (máx. 80 MB por foto).",
   PHOTOS_BATCH_INVALID: "Envie até 50 fotos por vez.",
   EVENT_HAS_PHOTOS: "Este momento ainda tem fotos. Mova as fotos antes de tirá-lo do álbum.",
   EVENT_LINK_INVALID: "Não deu para ligar este momento da programação ao álbum. Confira se ele tem horário de término.",

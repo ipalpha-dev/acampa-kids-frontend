@@ -38,9 +38,9 @@ describe("album bytes — fetched with the session, kept in memory for the sessi
 describe("planBatches — what photos-api accepts per import", () => {
   const file = (name: string, type: string, size: number) => Object.defineProperty(new File([new Uint8Array(1)], name, { type }), "size", { value: size });
 
-  it("≤ 50 files and ≤ 90 MB per batch; other types, empty or > 25 MB files stay out", () => {
+  it("≤ 50 files and ≤ 90 MB per batch; other types, empty or > 80 MB files stay out", () => {
     const many = Array.from({ length: 120 }, (_, i) => file(`p${i}.jpg`, "image/jpeg", 1000));
-    const { batches, refused } = planBatches([...many, file("big.jpg", "image/jpeg", 26 * 1024 * 1024), file("a.gif", "image/gif", 10), file("e.png", "image/png", 0)]);
+    const { batches, refused } = planBatches([...many, file("big.jpg", "image/jpeg", 81 * 1024 * 1024), file("a.gif", "image/gif", 10), file("e.png", "image/png", 0)]);
     expect(batches.map((b) => b.length)).toEqual([50, 50, 20]);
     expect(refused.map((f) => f.name)).toEqual(["big.jpg", "a.gif", "e.png"]);
     const heavy = Array.from({ length: 6 }, (_, i) => file(`h${i}.jpg`, "image/jpeg", 20 * 1024 * 1024));

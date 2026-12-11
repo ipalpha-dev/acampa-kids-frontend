@@ -416,11 +416,11 @@ export const LITERALS: Record<string, Partial<Record<Exclude<Locale, "pt">, stri
     fr: "Moment retiré de l'album.",
     de: "Programmpunkt aus dem Album entfernt.",
   },
-  "{n} foto(s) enviada(s). {m} arquivo(s) ficaram de fora (só JPG, PNG ou WebP de até 25 MB).": {
-    en: "{n} photo(s) sent. {m} file(s) were left out (only JPG, PNG or WebP up to 25 MB).",
-    es: "{n} foto(s) enviada(s). {m} archivo(s) quedaron fuera (solo JPG, PNG o WebP de hasta 25 MB).",
-    fr: "{n} photo(s) envoyée(s). {m} fichier(s) laissé(s) de côté (seulement JPG, PNG ou WebP jusqu'à 25 Mo).",
-    de: "{n} Foto(s) gesendet. {m} Datei(en) blieben außen vor (nur JPG, PNG oder WebP bis 25 MB).",
+  "{n} foto(s) enviada(s). {m} arquivo(s) ficaram de fora (só JPG, PNG ou WebP de até 80 MB).": {
+    en: "{n} photo(s) sent. {m} file(s) were left out (only JPG, PNG or WebP up to 80 MB).",
+    es: "{n} foto(s) enviada(s). {m} archivo(s) quedaron fuera (solo JPG, PNG o WebP de hasta 80 MB).",
+    fr: "{n} photo(s) envoyée(s). {m} fichier(s) laissé(s) de côté (seulement JPG, PNG ou WebP jusqu'à 80 Mo).",
+    de: "{n} Foto(s) gesendet. {m} Datei(en) blieben außen vor (nur JPG, PNG oder WebP bis 80 MB).",
   },
   "{n} foto(s) enviada(s). Cada uma foi para o momento em que foi tirada.": {
     en: "{n} photo(s) sent. Each went to the moment it was taken in.",

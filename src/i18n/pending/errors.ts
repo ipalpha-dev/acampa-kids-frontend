@@ -415,11 +415,11 @@ export const LITERALS: Record<string, { en: string; es: string; fr: string; de: 
     fr: "L'une des photos n'a pas pu être ouverte. Rien de ce lot n'a été envoyé — réessayez sans elle.",
     de: "Eines der Fotos ließ sich nicht öffnen. Aus diesem Stapel wurde nichts gesendet – versuch es ohne dieses Foto.",
   },
-  "Uma das fotos é grande demais (máx. 25 MB por foto).": {
-    en: "One of the photos is too large (max. 25 MB per photo).",
-    es: "Una de las fotos es demasiado grande (máx. 25 MB por foto).",
-    fr: "L'une des photos est trop lourde (25 Mo max. par photo).",
-    de: "Eines der Fotos ist zu groß (max. 25 MB pro Foto).",
+  "Uma das fotos é grande demais (máx. 80 MB por foto).": {
+    en: "One of the photos is too large (max. 80 MB per photo).",
+    es: "Una de las fotos es demasiado grande (máx. 80 MB por foto).",
+    fr: "L'une des photos est trop lourde (80 Mo max. par photo).",
+    de: "Eines der Fotos ist zu groß (max. 80 MB pro Foto).",
   },
   "Envie até 50 fotos por vez.": {
     en: "Send up to 50 photos at a time.",

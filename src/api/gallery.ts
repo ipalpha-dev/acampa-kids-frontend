@@ -108,9 +108,9 @@ export function fetchKidPhotos(token: string, personId: string): Promise<{ photo
   return api(`/api/gallery/kids/${encodeURIComponent(personId)}/photos`, { headers: bearer(token) });
 }
 
-// ── import (photos-api takes ≤ 50 files of ≤ 25 MB; Acampa streams each batch through) ──
+// ── import (photos-api takes ≤ 50 files of ≤ 80 MB; Acampa streams each batch through) ──
 
-export const PHOTO_MAX_BYTES = 25 * 1024 * 1024;
+export const PHOTO_MAX_BYTES = 80 * 1024 * 1024;
 export const BATCH_MAX_FILES = 50;
 /** the backend refuses a request body over 120 MB: stay well under it */
 export const BATCH_MAX_BYTES = 90 * 1024 * 1024;

@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { I18nProvider } from "../i18n";
 import ShareCard from "./ShareCard";
 
-/** A responsável (implied through their kid) confirms what is shared about THEMSELVES. */
+/** A responsável (acting for their kid) confirms what is shared about THEMSELVES. */
 const TITLE = "Confirme o que você compartilha com o acampamento";
 
 const view = (kinds: string[]) => ({ kinds, reasons: {} });

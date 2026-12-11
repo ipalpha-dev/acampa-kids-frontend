@@ -524,7 +524,7 @@ function Uploader({ token, disabled, onDone, onError }: { token: string; disable
       }
       onDone(
         refused.length > 0
-          ? tx("{n} foto(s) enviada(s). {m} arquivo(s) ficaram de fora (só JPG, PNG ou WebP de até 25 MB).", { n: done, m: refused.length })
+          ? tx("{n} foto(s) enviada(s). {m} arquivo(s) ficaram de fora (só JPG, PNG ou WebP de até 80 MB).", { n: done, m: refused.length })
           : tx("{n} foto(s) enviada(s). Cada uma foi para o momento em que foi tirada.", { n: done }),
       );
     } catch (err) {
